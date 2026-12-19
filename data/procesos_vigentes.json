@@ -1,0 +1,1043 @@
+{
+  "updatedAt": "2026-12-19T08:48:04.149Z",
+  "totalQualified": 13,
+  "processes": [
+    {
+      "code": "NIC-1798194964001-2026-00130",
+      "processType": "NIC",
+      "entityName": "EMPRESA PUBLICA DE ABASTECIMIENTO, INFRAESTRUCTURA Y LOGISTICA EN SALUD AIL E.P.",
+      "entityRuc": "1798194964001",
+      "province": "PICHINCHA",
+      "canton": "DISTRITO METROPOLITANO DE QUITO",
+      "title": "Adquisición de Equipos Informáticos de Propósito Específico y Accesorios Complementarios para la Subgerencia de Relaciones Públicas y Cooperación",
+      "status": "En Curso",
+      "publishedAt": "2026-12-17T16:25:00-05:00",
+      "deadlineAt": "2026-12-21T16:26:00-05:00",
+      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=5JAn3de29CimSCAfIE5Qxb-w-lT-hmI7RuiPLueBE2k,&op=0",
+      "priorityTier": "P1_STAR",
+      "categoryCode": "LAPTOPS",
+      "categoryLabel": "★ LAPTOPS / PORTÁTILES",
+      "categoryBadgeColor": "#7C3AED",
+      "isHighlightedStar": true,
+      "hoursRemaining": 60.6,
+      "urgencyLevel": "HOLGADO",
+      "estimatedTicketUsd": 4562,
+      "winScoreTotal": 97,
+      "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
+      "warnings": [],
+      "items": [
+        {
+          "cpc": "452200016",
+          "description": "Computador portátil profesional de alto rendimiento para edición fotográfica y producción audiovisual",
+          "unit": "Unidad",
+          "quantity": 2
+        },
+        {
+          "cpc": "452300040",
+          "description": "Computador de escritorio todo en uno (All-in-One) sofisticado para diseño gráfico",
+          "unit": "Unidad",
+          "quantity": 1
+        },
+        {
+          "cpc": "452900011",
+          "description": "Tableta digitalizadora profesional formato mediano",
+          "unit": "Unidad",
+          "quantity": 1
+        },
+        {
+          "cpc": "452900012",
+          "description": "Mouse inalámbrico ergonómico de precisión",
+          "unit": "Unidad",
+          "quantity": 3
+        }
+      ],
+      "attachments": [
+        {
+          "title": "DOCUMENTOS PREPARATORIOS",
+          "fileType": "TDR_PDF",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=FV6B4SXjvOoYnahOUZhNE6CLhDKDLaOxSSK3SGbsaoQ,&idPath=ixlzeEOWhS3N_mKVFEO3b7fbRzuYE73U2x2kYSuDhLw,"
+        },
+        {
+          "title": "PROYECTO ORDEN DE COMPRA",
+          "fileType": "ANEXO",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=_jDKjhpsDThHKXtbENyxweEIjp5DqragoIBDvyGL52s,&idPath=tZ1g8hFHf5gE5xPVGRRzg12ElgVJ3UnKkPsQr3s70zI,"
+        },
+        {
+          "title": "AIL_EP-SRPC-2026-0149-M",
+          "fileType": "ANEXO",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=cot87oxMI_wxtu_3bsV7E5VpfGeBUL-euM9uRoPOAsE,&idPath=h538c-deEvNMynSzxoyf7-sXCz18upHDwHAhh3R76Ac,"
+        }
+      ],
+      "suggestedProducts": [
+        {
+          "sku": "LAP0039",
+          "name": "LAPTOP ASUS TUF GAMING F16 FX607VJR-TU301 - INTEL CORE 5 205H - 8GB DDR5 - 512GB SSD NVME - NVIDIA RTX 3050 6GB GDDR6 - 16\" FHD+ 1920X1200 IPS 144HZ - TECLADO ES RGB - FREEDOS / WINDOWS 11 - MECHA GRAY",
+          "listPrice": 1168.7,
+          "standardCost": 899,
+          "qtyAvailable": 2,
+          "requestedQty": 2,
+          "stockCoveragePct": 100
+        },
+        {
+          "sku": "LAP0039",
+          "name": "LAPTOP ASUS TUF GAMING F16 FX607VJR-TU301 - INTEL CORE 5 205H - 8GB DDR5 - 512GB SSD NVME - NVIDIA RTX 3050 6GB GDDR6 - 16\" FHD+ 1920X1200 IPS 144HZ - TECLADO ES RGB - FREEDOS / WINDOWS 11 - MECHA GRAY",
+          "listPrice": 1168.7,
+          "standardCost": 899,
+          "qtyAvailable": 2,
+          "requestedQty": 1,
+          "stockCoveragePct": 100
+        },
+        {
+          "sku": "ACC1519",
+          "name": "MOUSEPAD MEETION MT-P010 RGB - 360X260X5MM - RIGIDO - BLACK",
+          "listPrice": 25.3,
+          "standardCost": 19.46,
+          "qtyAvailable": 6,
+          "requestedQty": 3,
+          "stockCoveragePct": 100
+        }
+      ]
+    },
+    {
+      "code": "NIC-2260017270001-2026-00191",
+      "processType": "NIC",
+      "entityName": "CENTRO DE ASISTENCIA SOCIAL INTEGRAL PARA LOS GRUPOS DE ATENCION PRIORITARIA LA JOYA DE LOS SACHAS",
+      "entityRuc": "2260017270001",
+      "province": "ORELLANA",
+      "canton": "LA JOYA DE LOS SACHAS",
+      "title": "REAPERTURA PARA LA ADQUISICIÓN DE EQUIPOS INFORMÁTICOS Y VIGENCIA TECNOLÓGICA PARA LA REALIZACIÓN DE ACTIVIDADES ADMINISTRATIVAS Y OPERATIVAS DEL CENTRO",
+      "status": "En Curso",
+      "publishedAt": "2026-12-18T18:47:00-05:00",
+      "deadlineAt": "2026-12-21T18:49:00-05:00",
+      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=WquSJOVc5hzhUxMctBPFOt32PMUDl2ipFX29TZ003UE,&op=0",
+      "priorityTier": "P1_STAR",
+      "categoryCode": "LAPTOPS",
+      "categoryLabel": "★ LAPTOPS / PORTÁTILES",
+      "categoryBadgeColor": "#7C3AED",
+      "isHighlightedStar": true,
+      "hoursRemaining": 63,
+      "urgencyLevel": "HOLGADO",
+      "estimatedTicketUsd": 4007.5,
+      "winScoreTotal": 97,
+      "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
+      "warnings": [],
+      "items": [
+        {
+          "cpc": "4522000127",
+          "description": "Computadora portátil Intel Core i5 13ª gen, 16GB RAM SO-DIMM DDR4",
+          "unit": "Unidad",
+          "quantity": 5
+        },
+        {
+          "cpc": "4522000127",
+          "description": "Computador portátil Intel Core i7 13ª gen, 10 núcleos, 16GB RAM SO-DIMM DDR4",
+          "unit": "Unidad",
+          "quantity": 4
+        },
+        {
+          "cpc": "4523000371",
+          "description": "Computador de Escritorio Intel Core i7 13ª gen, 16GB DDR4, SSD 500GB M.2 NVMe, Monitor 19.5 LED + 2 Reguladores 600VA",
+          "unit": "Unidad",
+          "quantity": 1
+        },
+        {
+          "cpc": "452300089",
+          "description": "Computador escritorio alto rendimiento Intel Core i9-14900, 32GB DDR5, Fuente 750W 80+ Bronze",
+          "unit": "Unidad",
+          "quantity": 1
+        },
+        {
+          "cpc": "4516003177",
+          "description": "Impresora a color tinta continua 30-35 PPM",
+          "unit": "Unidad",
+          "quantity": 1
+        },
+        {
+          "cpc": "4811000117",
+          "description": "Escáner ADF mínimo 50 hojas, dúplex 60-78 IPM",
+          "unit": "Unidad",
+          "quantity": 1
+        }
+      ],
+      "attachments": [
+        {
+          "title": "ESPECIFICACIONES TECNICAS (Descargar SERCOP)",
+          "fileType": "TDR_PDF",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=tCdJfhIFHLnHrwNhpUmlI8G3A7DygITKQyUNuwxp-fI,&idPath=3DIQuSPtKuN33K_Alp4oVRYyyMBhizWkEr4MP8AM3Rc,"
+        }
+      ],
+      "suggestedProducts": [
+        {
+          "sku": "RAM0021",
+          "name": "RAM CRUCIAL PRO OVERCLOCKING 16GB 6000MT/S - DDR5 - CL36 ) - UDIMM - INTEL XMP 3.0 / AMD EXPO - WHITE (CP2K16G60C36U5W)",
+          "listPrice": 318.5,
+          "standardCost": 245,
+          "qtyAvailable": 6,
+          "requestedQty": 5,
+          "stockCoveragePct": 100
+        },
+        {
+          "sku": "LAP0041",
+          "name": "LAPTOP HEWLETT PACKARD INTEL CORE ULTRA 7 356H (HASTA 4.7 GHZ CON TURBO BOOST, 18 MB DE CACHÉ L3, 16 NÚCLEOS Y 16 HILOS) 32 GB DDR5-5600 MT/S (2 X 16 GB), 2 RANURAS SODIMM 1 TB SSD PCIE GEN5 NVME M.2 16\" (40.6 CM) WUXGA 1920 X 1200, PANEL IPS ANTIRREFLEJANTE, 300 NITS, 45% NTSC, 60 HZ DK9V8LT",
+          "listPrice": 1,
+          "standardCost": 0.72,
+          "qtyAvailable": 0,
+          "requestedQty": 4,
+          "stockCoveragePct": 0
+        },
+        {
+          "sku": "LAP0039",
+          "name": "LAPTOP ASUS TUF GAMING F16 FX607VJR-TU301 - INTEL CORE 5 205H - 8GB DDR5 - 512GB SSD NVME - NVIDIA RTX 3050 6GB GDDR6 - 16\" FHD+ 1920X1200 IPS 144HZ - TECLADO ES RGB - FREEDOS / WINDOWS 11 - MECHA GRAY",
+          "listPrice": 1168.7,
+          "standardCost": 899,
+          "qtyAvailable": 2,
+          "requestedQty": 1,
+          "stockCoveragePct": 100
+        },
+        {
+          "sku": "LAP0040",
+          "name": "NOTEBOOK LENOVO THINKPAD L16 GEN 2 - INTEL CORE ULTRA 7 255U - 32GB DDR5-5600 - 1TB SSD - 16\" WUXGA (1920X1200) IPS - TECLADO ES - S.O - WIN 11 PRO - BLACK (21SBS5CQ00)",
+          "listPrice": 1,
+          "standardCost": 1900,
+          "qtyAvailable": 2,
+          "requestedQty": 1,
+          "stockCoveragePct": 100
+        },
+        {
+          "sku": "IMP0012",
+          "name": "MULTIFUNCIONAL EPSON ECOTANK L3352 - WIFI - USB - 33PPM - WHITE  (C11CL62303)",
+          "listPrice": 261.3,
+          "standardCost": 201,
+          "qtyAvailable": 1,
+          "requestedQty": 1,
+          "stockCoveragePct": 100
+        }
+      ]
+    },
+    {
+      "code": "NIC-0160050020001-2026-00131",
+      "processType": "NIC",
+      "entityName": "EMPRESA PÚBLICA MUNICIPAL DE TELECOMUNICACIONES, AGUA POTABLE, ALCANTARILLADO Y SANEAMIENTO DE CUENCA ETAPA EP",
+      "entityRuc": "0160050020001",
+      "province": "AZUAY",
+      "canton": "CUENCA",
+      "title": "ADQUISICIÓN DE MINI PC NUC ASUS 15 PRO, INTERFAZ RS232-1745 Y AMPLIFICADOR CS1704 1-LINE AMPLIFIER PARA EL REEMPLAZO DEL SERVIDOR QMATIC HUB",
+      "status": "En Curso",
+      "publishedAt": "2026-12-18T11:20:00-05:00",
+      "deadlineAt": "2026-12-23T11:21:00-05:00",
+      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=CMUJpASqt0-DdVow0h-Zx_27YiPQFyLzaSLflF9wtbk,&op=0",
+      "priorityTier": "P1_STAR",
+      "categoryCode": "DESKTOP",
+      "categoryLabel": "★ COMPUTADORAS DESKTOP & WORKSTATIONS",
+      "categoryBadgeColor": "#1D4ED8",
+      "isHighlightedStar": true,
+      "hoursRemaining": 103.5,
+      "urgencyLevel": "HOLGADO",
+      "estimatedTicketUsd": 2068.2,
+      "winScoreTotal": 97,
+      "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
+      "warnings": [],
+      "items": [
+        {
+          "cpc": "452400018",
+          "description": "Mini PC NUC Asus 15 PRO",
+          "unit": "Unidad",
+          "quantity": 1
+        },
+        {
+          "cpc": "452400018",
+          "description": "Interface RS232-1745",
+          "unit": "Unidad",
+          "quantity": 1
+        },
+        {
+          "cpc": "452400018",
+          "description": "CS1704 1-LINE AMPLIFIER",
+          "unit": "Unidad",
+          "quantity": 1
+        }
+      ],
+      "attachments": [
+        {
+          "title": "FORMULARIO OBLIGATORIO (Descargar SERCOP)",
+          "fileType": "PROFORMA_FORM",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=4S3P2XHWwlGWibfWjbhiSEGTPqv7ObRzZk9hyauAWDc,&idPath=-mjesfbXT2Ab6A0drpPcWXfvoH8mxEwq-6G3mFZIomQ,"
+        },
+        {
+          "title": "FORMULARIO, INC, ESPECIFICACIONES (Descargar SERCOP)",
+          "fileType": "TDR_PDF",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=sZLLWLCdiNUssBPaGYgiQk-GO5R88cqosljrPvdWUig,&idPath=3Uj2m02Nu5uW40s1x2EnqQUw9ze09fsjY4j3hwFKQFU,"
+        }
+      ],
+      "suggestedProducts": [
+        {
+          "sku": "CPU0019",
+          "name": "PROCESADOR AMD RYZEN 5 5500X3D - 6 NUCLEOS 12 HILOS - 3.0GHZ / 4.0GHZ TURBO - 96MB - SOCKET AM4 - 105W TDP - SIN GRAFICOS INTEGRADOS - SIN COOLER",
+          "listPrice": 228.2,
+          "standardCost": 175.5,
+          "qtyAvailable": 3,
+          "requestedQty": 1,
+          "stockCoveragePct": 100
+        }
+      ]
+    },
+    {
+      "code": "NC-1798194735001-2026-00035",
+      "processType": "NCO",
+      "entityName": "MINISTERIO DEL INTERIOR",
+      "entityRuc": "1798194735001",
+      "province": "PICHINCHA",
+      "canton": "DISTRITO METROPOLITANO DE QUITO",
+      "title": "ADQUISICIÓN DE EQUIPOS INFORMÁTICOS Y LICENCIAS PARA EL MDI A NIVEL NACIONAL",
+      "status": "En Curso",
+      "publishedAt": "2026-12-16T10:53:00-05:00",
+      "deadlineAt": "2027-01-28T10:00:00-05:00",
+      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=28x3H-xlDDO8mKlPHoxNhkZACWYHg6GUgYkktMG5IZY,&op=0",
+      "priorityTier": "P1_STAR",
+      "categoryCode": "LAPTOPS",
+      "categoryLabel": "★ LAPTOPS / PORTÁTILES",
+      "categoryBadgeColor": "#7C3AED",
+      "isHighlightedStar": true,
+      "hoursRemaining": 966.2,
+      "urgencyLevel": "HOLGADO",
+      "estimatedTicketUsd": 23.4,
+      "winScoreTotal": 97,
+      "commercialStrategyNote": "ESTUDIO DE MERCADO (NCO): Cotizar con margen institucional saludable (+15%) para proteger el presupuesto referencial de la futura Subasta Inversa (SIE) y activar seguimiento.",
+      "warnings": [],
+      "items": [
+        {
+          "cpc": "452200012",
+          "description": "Portátiles / Equipos informáticos y licencias para el MDI a nivel nacional (Ver Solicitud de Ofertas)",
+          "unit": "Global",
+          "quantity": 1
+        }
+      ],
+      "attachments": [
+        {
+          "title": "SOLICITUD DE OFERTAS (Descargar SERCOP)",
+          "fileType": "TDR_PDF",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=TlZb-V-brbZo7STTxfsQBMe-GaSYQb96Eq0cIkLtdRY,&idPath=pLL2n83qwpfojg1YSPieEZAA6ip4-RN8k091FNhR9Wk,"
+        },
+        {
+          "title": "FORMULARIOS (Descargar SERCOP)",
+          "fileType": "PROFORMA_FORM",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=T1FDPgPr4QiLRlnU3GuvCDo54vJ9TPobw0eBM2cjgTw,&idPath=DzByB4u_D-rwJCdZO5hL4U3-4hLk6srmTQQEudhpDP0,"
+        },
+        {
+          "title": "AVISO ESPECIFICO (Descargar SERCOP)",
+          "fileType": "ANEXO",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=lqNTs1MBcBX9gzL19-ubI22xCi8i0XIuVTZDEhdB2yE,&idPath=QRwMHg3aqgZP6vVk-NE8n1PaAlYaTMYfaAOQOjZr7gg,"
+        }
+      ],
+      "suggestedProducts": [
+        {
+          "sku": "ELE0020",
+          "name": "UPS ABLEREX AB-R1208N - 750VA - 375W - 6 TOMAS - 120V",
+          "listPrice": 23.4,
+          "standardCost": 18,
+          "qtyAvailable": 20,
+          "requestedQty": 1,
+          "stockCoveragePct": 100
+        }
+      ]
+    },
+    {
+      "code": "NC-2060018440001-2026-00004",
+      "processType": "NCO",
+      "entityName": "EMPRESA PUBLICA MUNICIPAL DE AGUA POTABLE DE ALCANTARILLADO DE SANTA CRUZ EP",
+      "entityRuc": "2060018440001",
+      "province": "GALAPAGOS",
+      "canton": "SANTA CRUZ",
+      "title": "Adquisición de equipos informáticos para el Laboratorio de Calidad de Agua de la EPMAPASC, E.P.",
+      "status": "En Curso",
+      "publishedAt": "2026-12-17T14:38:00-05:00",
+      "deadlineAt": "2026-12-21T14:40:00-05:00",
+      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=v7A8sA2Q1GMiRROpflHGLXVvQJo-Fg5CvxIQKK124UU,&op=0",
+      "priorityTier": "P1_STAR",
+      "categoryCode": "LAPTOPS",
+      "categoryLabel": "★ LAPTOPS / PORTÁTILES",
+      "categoryBadgeColor": "#7C3AED",
+      "isHighlightedStar": true,
+      "hoursRemaining": 58.9,
+      "urgencyLevel": "HOLGADO",
+      "estimatedTicketUsd": 676.3,
+      "winScoreTotal": 90,
+      "commercialStrategyNote": "ESTUDIO DE MERCADO (NCO): Cotizar con margen institucional saludable (+15%) para proteger el presupuesto referencial de la futura Subasta Inversa (SIE) y activar seguimiento.",
+      "warnings": [],
+      "items": [
+        {
+          "cpc": "452200011",
+          "description": "Computador portátil tipo estación de trabajo móvil (workstation), mín. 12 núcleos / 16 hilos, turbo 4.5 GHz",
+          "unit": "Unidad",
+          "quantity": 1
+        },
+        {
+          "cpc": "451600318",
+          "description": "Impresora multifunción a color tinta continua formato A3+ CMYK",
+          "unit": "Unidad",
+          "quantity": 1
+        }
+      ],
+      "attachments": [
+        {
+          "title": "INFORME DE NECESIDAD",
+          "fileType": "ANEXO",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=SvWEqPevioQdhyP6yqpMcud7ZBInxX_F8-valNJa2pw,&idPath=8EksfiDKIx9cVEuQjkFXK_-z7lgmIkSlKuO-EvwT8Y4,"
+        },
+        {
+          "title": "ESPECIFICACIONES TECNICAS",
+          "fileType": "TDR_PDF",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=8sKLx3eUQs6bkkQXdbzzedesuPpqeDaojJIbZUXAuFg,&idPath=QmzZyHqQm_tw0NdRc4IF4hFWYSbUKL_5Q50qIUawbTQ,"
+        },
+        {
+          "title": "FORMULARIO DEL PERFIL DE INTEGRIDAD",
+          "fileType": "PROFORMA_FORM",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=hkl5o1a2GI0-gktu5bcpzgCfH-2oNZblgoQ96wHVLvc,&idPath=fXSIrjEc02igQsyk0PrMf0K7Q8rIR2xAyq6ZrMQhSbo,"
+        }
+      ],
+      "suggestedProducts": [
+        {
+          "sku": "CPU0034",
+          "name": "PROCESADOR AMD RYZEN 7 7700X3D - 8 NUCLEOS 16 HILOS - 4.0GHZ / 4.5GHZ TURBO - 96MB  - SOCKET AM5 - 120W TDP - GRAFICOS INTEGRADOS - SIN COOLER (100-100002235WOF)",
+          "listPrice": 415,
+          "standardCost": 319.2,
+          "qtyAvailable": 2,
+          "requestedQty": 1,
+          "stockCoveragePct": 100
+        },
+        {
+          "sku": "IMP0012",
+          "name": "MULTIFUNCIONAL EPSON ECOTANK L3352 - WIFI - USB - 33PPM - WHITE  (C11CL62303)",
+          "listPrice": 261.3,
+          "standardCost": 201,
+          "qtyAvailable": 1,
+          "requestedQty": 1,
+          "stockCoveragePct": 100
+        }
+      ]
+    },
+    {
+      "code": "NIC-1768143220001-2026-00023",
+      "processType": "NIC",
+      "entityName": "CONSEJO CANTONAL DE PROTECCION DE DERECHOS DEL CANTON PEDRO VICENTE MALDONADO",
+      "entityRuc": "1768143220001",
+      "province": "PICHINCHA",
+      "canton": "PEDRO VICENTE MALDONADO",
+      "title": "ADQUISICIÓN DE UNA COMPUTADORA DE ESCRITORIO PARA EL FORTALECIMIENTO DE LAS ACTIVIDADES TÉCNICAS DEL CONSEJO CANTONAL DE PROTECCIÓN DE DERECHOS",
+      "status": "En Curso",
+      "publishedAt": "2026-12-18T10:15:00-05:00",
+      "deadlineAt": "2026-12-21T12:02:00-05:00",
+      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=_YyJqv3HO3tQHTtharLeb7UFt0oOCUmn0WmuINjkaKU,&op=0",
+      "priorityTier": "P1_STAR",
+      "categoryCode": "DESKTOP",
+      "categoryLabel": "★ COMPUTADORAS DESKTOP & WORKSTATIONS",
+      "categoryBadgeColor": "#1D4ED8",
+      "isHighlightedStar": true,
+      "hoursRemaining": 56.2,
+      "urgencyLevel": "HOLGADO",
+      "estimatedTicketUsd": 292.5,
+      "winScoreTotal": 89,
+      "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
+      "warnings": [
+        "Verificar liberación/no disponibilidad en Catálogo Electrónico SERCOP (configuración parece estándar)."
+      ],
+      "items": [
+        {
+          "cpc": "452300081",
+          "description": "Computadora de escritorio Perfil 0",
+          "unit": "Unidad",
+          "quantity": 1
+        }
+      ],
+      "attachments": [
+        {
+          "title": "INFORME DE NECESIDAD (Descargar SERCOP)",
+          "fileType": "ANEXO",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=IY-JN9rA9CcTsabxHAXsUtt-AvsucEq9tIh4AD8p0RA,&idPath=xXyxc3jIlgnTpGxKJALojlO2CeabEpIBdMjWFDi_l9g,"
+        },
+        {
+          "title": "ESPECIFICACIONES TECNICAS (ES)",
+          "fileType": "TDR_PDF",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=fuO978ItZYpRpJQqkOKCnjnWpzm29RM3rg7oqutxmmM,&idPath=4BlTQVLWj95dxUhT8aPmp38Fhy-aRajpXustkPVACrc,"
+        }
+      ],
+      "suggestedProducts": [
+        {
+          "sku": "SRV0058",
+          "name": "SERVIDOR NAS UGREEN NASYNC DH2300 - 2 BAHIAS SATA (2.5\"/3.5\" HASTA 64TB) - CPU ROCKCHIP RK3576 8-CORE - 4GB LPDDR4X - 32GB EMMC - LAN 1GBE / HDMI 4K 60HZ / USB-C / 2X USB 3.2 - NFC - SIN DISCOS - SPACE GRAY",
+          "listPrice": 292.5,
+          "standardCost": 225,
+          "qtyAvailable": 1,
+          "requestedQty": 1,
+          "stockCoveragePct": 100
+        }
+      ]
+    },
+    {
+      "code": "NIC-1768161040001-2026-00124",
+      "processType": "NIC",
+      "entityName": "REGISTRO DE LA PROPIEDAD Y MERCANTIL DEL CANTON PEDRO MONCAYO",
+      "entityRuc": "1768161040001",
+      "province": "PICHINCHA",
+      "canton": "PEDRO MONCAYO",
+      "title": "ADQUISICIÓN DE DISCOS DUROS PARA EL SERVIDOR INFORMÁTICO DEL DATA CENTER INSTITUCIONAL",
+      "status": "En Curso",
+      "publishedAt": "2026-12-17T13:10:00-05:00",
+      "deadlineAt": "2026-12-21T13:10:00-05:00",
+      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=zGIzq2CIlQ8_UCSwnWL6YMPjJ6xwvUvH3SGA02Rkwik,&op=0",
+      "priorityTier": "P1_STAR",
+      "categoryCode": "ALMACENAMIENTO",
+      "categoryLabel": "★ ALMACENAMIENTO (DISCOS / SSD)",
+      "categoryBadgeColor": "#059669",
+      "isHighlightedStar": true,
+      "hoursRemaining": 57.4,
+      "urgencyLevel": "HOLGADO",
+      "estimatedTicketUsd": 330.74,
+      "winScoreTotal": 88,
+      "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
+      "warnings": [],
+      "items": [
+        {
+          "cpc": "452900019",
+          "description": "Disco Duro HDD servidor HPE ProLiant DL385 Gen10 P/N 881457-B21: 2.4TB SAS 12G 10K SFF Hot Plug",
+          "unit": "Unidad",
+          "quantity": 2
+        }
+      ],
+      "attachments": [
+        {
+          "title": "FORMULARIO DE INTEGRIDAD",
+          "fileType": "PROFORMA_FORM",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=R79HiXjOOpLydb4PPMjK81TX_MZrOA4dDES_aKc8GxQ,&idPath=_UktCTrRpZb98PAjQH86mbysNgLuFUF0K7GRvdmv-ZQ,"
+        },
+        {
+          "title": "ESPECIFICACIONES TECNICAS DISCOS SERVIDOR",
+          "fileType": "TDR_PDF",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=rbyfE3Xey-pm-7DSCToT-CKrMFk6WRWY2w9eO_bBTt4,&idPath=9Y1J-47-zoXD_N8t_e082T5tURXeWdLFoLgMd2HCucc,"
+        }
+      ],
+      "suggestedProducts": [
+        {
+          "sku": "HDD0045",
+          "name": "DISCO DURO EXTERNO ADATA HD330 2TB - 2.5\" - USB 3.2 GEN 1 (5GBPS) - ANTIGOLPES / SENSOR DE IMPACTO - CIFRADO AES 256-BIT - BLUE (AHD330-2TU31-CBL)",
+          "listPrice": 165.37,
+          "standardCost": 127.21,
+          "qtyAvailable": 1,
+          "requestedQty": 2,
+          "stockCoveragePct": 50
+        }
+      ]
+    },
+    {
+      "code": "NIC-1768152800001-2026-01217",
+      "processType": "NIC",
+      "entityName": "CORPORACION ELECTRICA DEL ECUADOR CELEC EP.",
+      "entityRuc": "1768152800001",
+      "province": "PICHINCHA",
+      "canton": "DISTRITO METROPOLITANO DE QUITO",
+      "title": "TRA ACTUALIZACIÓN DE LICENCIA ISABRIX MULTISITIO Y ADQUISICIÓN DE 7 NUEVOS RELOJES BIOMÉTRICOS PARA LOCALIDADES DE CELEC EP",
+      "status": "En Curso",
+      "publishedAt": "2026-12-18T16:00:00-05:00",
+      "deadlineAt": "2026-12-21T16:35:00-05:00",
+      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=X5tqN6HJFVj4iKTbIeQc8ajypPFnmiuCk1Oy9On2-Sc,&op=0",
+      "priorityTier": "P1_STAR",
+      "categoryCode": "VIDEOVIGILANCIA",
+      "categoryLabel": "★ VIDEOVIGILANCIA Y BIOMETRÍA",
+      "categoryBadgeColor": "#EA580C",
+      "isHighlightedStar": true,
+      "hoursRemaining": 60.8,
+      "urgencyLevel": "HOLGADO",
+      "estimatedTicketUsd": 1321,
+      "winScoreTotal": 80,
+      "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
+      "warnings": [],
+      "items": [
+        {
+          "cpc": "452300051",
+          "description": "Relojes Biométricos para Control de Asistencia del Personal con Huella Digital",
+          "unit": "Unidad",
+          "quantity": 7
+        },
+        {
+          "cpc": "733100011",
+          "description": "Actualización licencia software ISABRIX versión multisitio",
+          "unit": "Global",
+          "quantity": 1
+        }
+      ],
+      "attachments": [
+        {
+          "title": "ESPECIFICACION TECNICA IFC-CELECEP-2026-07207",
+          "fileType": "TDR_PDF",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=dQ_9ZpcREax9Aw3nd7c4pjlZWZrSsyhGRo0C_3SWtbg,&idPath=3fg6NxXMfoO_q7X7RQhJuoJSzdSlK9Gr6AALcgBLCTA,"
+        },
+        {
+          "title": "ANEXOS ET",
+          "fileType": "ANEXO",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=pEgU6NEE6Wts2Fm_W1Wxc0fisLrduxIJrGwiIKUAM4I,&idPath=liuaIkyg5xSKGpUHWulQXXKvBYuJsKRiIgQeQrWQ1ZE,"
+        },
+        {
+          "title": "ODC MODELO",
+          "fileType": "PROFORMA_FORM",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=8ENhk54ZfrVGesraDfGBTZUWmSML4E2lbQTlE9I4wvA,&idPath=zghQgXEl5U7YRWbDuUsusgFl-PMd1LOZejWimGuSPdk,"
+        }
+      ],
+      "suggestedProducts": [
+        {
+          "sku": "VIG0310",
+          "name": "BIOMETRICO CONTROL ASISTENCIA 3NSTAR TA040 | Huella + Clave + Tarjeta | LAN + USB | Batería 4h | Control Acceso | Negro",
+          "listPrice": 168,
+          "standardCost": 120.96,
+          "qtyAvailable": 0,
+          "requestedQty": 7,
+          "stockCoveragePct": 0
+        }
+      ]
+    },
+    {
+      "code": "NIC-0160050020001-2026-00130",
+      "processType": "NIC",
+      "entityName": "EMPRESA PÚBLICA MUNICIPAL DE TELECOMUNICACIONES, AGUA POTABLE, ALCANTARILLADO Y SANEAMIENTO DE CUENCA ETAPA EP",
+      "entityRuc": "0160050020001",
+      "province": "AZUAY",
+      "canton": "CUENCA",
+      "title": "ADQUISICIÓN DE DISCOS DUROS EXTERNOS DE 4 TB PARA EL DEPARTAMENTO DE COMUNICACIÓN DE ETAPA EP",
+      "status": "En Curso",
+      "publishedAt": "2026-12-18T09:45:00-05:00",
+      "deadlineAt": "2026-12-22T09:46:00-05:00",
+      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=dtdwzx7bsUmq59W2KVNda4WdtPtsEcQHJJ33vYFXvKI,&op=0",
+      "priorityTier": "P1_STAR",
+      "categoryCode": "ALMACENAMIENTO",
+      "categoryLabel": "★ ALMACENAMIENTO (DISCOS / SSD)",
+      "categoryBadgeColor": "#059669",
+      "isHighlightedStar": true,
+      "hoursRemaining": 78,
+      "urgencyLevel": "HOLGADO",
+      "estimatedTicketUsd": 661.48,
+      "winScoreTotal": 80,
+      "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
+      "warnings": [],
+      "items": [
+        {
+          "cpc": "452700035",
+          "description": "Disco duro externo de 4 TB USB",
+          "unit": "Unidad",
+          "quantity": 4
+        }
+      ],
+      "attachments": [
+        {
+          "title": "ANEXO 1 (Especificaciones Técnicas)",
+          "fileType": "TDR_PDF",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=vDEL6qggg6cMlVLSw6IyocGarhoiUWTh4FuboDwjjtg,&idPath=SXztp6jG4_MJvQETq1i31cXR_gs9LWcxkGx3qxBZriA,"
+        },
+        {
+          "title": "FORMULARIO INTEGRIDAD",
+          "fileType": "PROFORMA_FORM",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=BND0LRPDIigaAaNy8w4fIS45xJydIxfrQ-Mjmz43wKA,&idPath=o0RFgfrIklIfym4rwa8qrQVVtudy8CrVJCzLJrd2wcw,"
+        }
+      ],
+      "suggestedProducts": [
+        {
+          "sku": "HDD0045",
+          "name": "DISCO DURO EXTERNO ADATA HD330 2TB - 2.5\" - USB 3.2 GEN 1 (5GBPS) - ANTIGOLPES / SENSOR DE IMPACTO - CIFRADO AES 256-BIT - BLUE (AHD330-2TU31-CBL)",
+          "listPrice": 165.37,
+          "standardCost": 127.21,
+          "qtyAvailable": 1,
+          "requestedQty": 4,
+          "stockCoveragePct": 25
+        }
+      ]
+    },
+    {
+      "code": "NC-1160026390001-2026-00001",
+      "processType": "NCO",
+      "entityName": "GOBIERNO AUTONOMO DESCENTRALIZADO DE LA PARROQUIA EL LUCERO",
+      "entityRuc": "1160026390001",
+      "province": "LOJA",
+      "canton": "CALVAS",
+      "title": "SISTEMA DE VIDEOVIGILANCIA IP PARA LA PARROQUIA EL LUCERO (NVR 16CH, 10 CÁMARAS 8MP/PTZ, DISCOS 8TB, SWITCHES POE, UPS Y MONITOR 32\")",
+      "status": "En Curso",
+      "publishedAt": "2026-12-11T17:00:00-05:00",
+      "deadlineAt": "2026-12-22T16:00:00-05:00",
+      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=xYpDvJyzLOjfs6v5JJiqVxW6eu5E-rVt_PKOJdwmy_g,&op=0",
+      "priorityTier": "P1_STAR",
+      "categoryCode": "VIDEOVIGILANCIA",
+      "categoryLabel": "★ VIDEOVIGILANCIA Y BIOMETRÍA",
+      "categoryBadgeColor": "#EA580C",
+      "isHighlightedStar": true,
+      "hoursRemaining": 84.2,
+      "urgencyLevel": "HOLGADO",
+      "estimatedTicketUsd": 6443.24,
+      "winScoreTotal": 80,
+      "commercialStrategyNote": "ESTUDIO DE MERCADO (NCO): Cotizar con margen institucional saludable (+15%) para proteger el presupuesto referencial de la futura Subasta Inversa (SIE) y activar seguimiento.",
+      "warnings": [
+        "Exige instalación en sitio en LOJA (fuera de cobertura directa Costa; validar subcontrato local antes de ofertar)."
+      ],
+      "items": [
+        {
+          "cpc": "473130016",
+          "description": "Video grabador NVR 16CH HD con analítica AcuSeek",
+          "unit": "Unidad",
+          "quantity": 1
+        },
+        {
+          "cpc": "473130016",
+          "description": "Disco duro Surveillance 8TB",
+          "unit": "Unidad",
+          "quantity": 2
+        },
+        {
+          "cpc": "473130016",
+          "description": "Cámara IP 8MP híbrida IR y audio",
+          "unit": "Unidad",
+          "quantity": 6
+        },
+        {
+          "cpc": "473130016",
+          "description": "Cámara PTZ 32X 6MP/4MP",
+          "unit": "Unidad",
+          "quantity": 4
+        },
+        {
+          "cpc": "473130016",
+          "description": "Switches PoE 4p (3x) y 8p (2x) + UPS 1000VA + Monitor LED 32\"",
+          "unit": "Unidad",
+          "quantity": 7
+        }
+      ],
+      "attachments": [
+        {
+          "title": "INFORME DE NECESIDAD",
+          "fileType": "TDR_PDF",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=BFeiPOFvN9K-2i4K3fbgpxaRjhQ3Xhha-3gzkLQqMeY,&idPath=Rim1nWBjzVhxZAhYc2Bj-u4ewhAlA40LHEA8JalRiEk,"
+        }
+      ],
+      "suggestedProducts": [
+        {
+          "sku": "VIG0232",
+          "name": "PAREJA VIDEO BALUM HIKVISION (DS-1H18S/E(C))",
+          "listPrice": 2.2,
+          "standardCost": 1.53,
+          "qtyAvailable": 5,
+          "requestedQty": 1,
+          "stockCoveragePct": 100
+        },
+        {
+          "sku": "HDD0045",
+          "name": "DISCO DURO EXTERNO ADATA HD330 2TB - 2.5\" - USB 3.2 GEN 1 (5GBPS) - ANTIGOLPES / SENSOR DE IMPACTO - CIFRADO AES 256-BIT - BLUE (AHD330-2TU31-CBL)",
+          "listPrice": 165.37,
+          "standardCost": 127.21,
+          "qtyAvailable": 1,
+          "requestedQty": 2,
+          "stockCoveragePct": 50
+        },
+        {
+          "sku": "VIG0295",
+          "name": "GRABADOR NVR TP-LINK VIGI NVR4064H - 64 CANALES - 8MP - 4 SATA HASTA 64TB (VIGI NVR4064H)",
+          "listPrice": 624,
+          "standardCost": 449.28,
+          "qtyAvailable": 0,
+          "requestedQty": 6,
+          "stockCoveragePct": 0
+        },
+        {
+          "sku": "VIG0285",
+          "name": "CÁMARA IP PTZ TP-LINK VIGI INSIGHT PTZ5425 - 4MP FULL COLOR - ZOOM ÓPTICO 25X - SPEED DOME - IP66 (INSIGHT PTZ5425)",
+          "listPrice": 555,
+          "standardCost": 399.6,
+          "qtyAvailable": 0,
+          "requestedQty": 4,
+          "stockCoveragePct": 0
+        },
+        {
+          "sku": "ELE0467",
+          "name": "BATERIA POWEST FL-1290 12V 9AH PARA UPS",
+          "listPrice": 20.9,
+          "standardCost": 15.62,
+          "qtyAvailable": 30,
+          "requestedQty": 7,
+          "stockCoveragePct": 100
+        }
+      ]
+    },
+    {
+      "code": "NC-1760002600001-2026-00225",
+      "processType": "NCO",
+      "entityName": "BANCO CENTRAL DEL ECUADOR",
+      "entityRuc": "1760002600001",
+      "province": "PICHINCHA",
+      "canton": "DISTRITO METROPOLITANO DE QUITO",
+      "title": "ADQUISICIÓN, INSTALACIÓN Y PUESTA EN FUNCIONAMIENTO DE EQUIPAMIENTO DE VIDEOVIGILANCIA (34 CÁMARAS 5MP), ALMACENAMIENTO NAS (96TB/48TB), ULTRABOOKS, WORKSTATIONS Y SWITCHES POE",
+      "status": "En Curso",
+      "publishedAt": "2026-12-18T20:00:00-05:00",
+      "deadlineAt": "2026-12-22T20:00:00-05:00",
+      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=afdwifAuKmBcDAwDlcMmgAeONjgxhfKw1zTcvHdjy4k,&op=0",
+      "priorityTier": "P1_STAR",
+      "categoryCode": "ALMACENAMIENTO",
+      "categoryLabel": "★ ALMACENAMIENTO (DISCOS / SSD)",
+      "categoryBadgeColor": "#059669",
+      "isHighlightedStar": true,
+      "hoursRemaining": 88.2,
+      "urgencyLevel": "HOLGADO",
+      "estimatedTicketUsd": 402477.5,
+      "winScoreTotal": 72,
+      "commercialStrategyNote": "ESTUDIO DE MERCADO (NCO): Cotizar con margen institucional saludable (+15%) para proteger el presupuesto referencial de la futura Subasta Inversa (SIE) y activar seguimiento.",
+      "warnings": [
+        "Exige instalación en sitio en PICHINCHA (fuera de cobertura directa Costa; validar subcontrato local antes de ofertar)."
+      ],
+      "items": [
+        {
+          "cpc": "473130016",
+          "description": "Cámara fija tipo domo 5MP con analítica de video (Matriz, Sangolquí, Cuenca)",
+          "unit": "Unidad",
+          "quantity": 19
+        },
+        {
+          "cpc": "473130016",
+          "description": "Cámara fija tipo bala 5MP con analítica de video (Matriz, Sangolquí, Cuenca)",
+          "unit": "Unidad",
+          "quantity": 15
+        },
+        {
+          "cpc": "473130016",
+          "description": "NAS Storage Array 96TB (1x) + 48TB (2x)",
+          "unit": "Unidad",
+          "quantity": 3
+        },
+        {
+          "cpc": "452200019",
+          "description": "Ultrabook corporativa",
+          "unit": "Unidad",
+          "quantity": 3
+        },
+        {
+          "cpc": "452900028",
+          "description": "Switch 24 puertos Gigabit PoE+ IEEE 802.3at/af",
+          "unit": "Unidad",
+          "quantity": 3
+        },
+        {
+          "cpc": "4523000411",
+          "description": "Estaciones de trabajo / Mejora tecnológica servidores CCTV y monitoreo",
+          "unit": "Unidad",
+          "quantity": 10
+        }
+      ],
+      "attachments": [
+        {
+          "title": "INFORME DE NECESIDAD DE LA CONTRATACION",
+          "fileType": "ANEXO",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=jSG5kyZCBG7kSxf0Kth3Mgn1yuhfc9anRIYkVNNMgjA,&idPath=G4Tg522cbL6ABmIYCwAVkWQPjPIVBbB0KQjFWGViyFo,"
+        },
+        {
+          "title": "MODELO DE PUBLICACION DE NECESIDAD",
+          "fileType": "PROFORMA_FORM",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=xLgsMisLd5bjNJJ1T0ZeWUE1FGc3lrNAdzt4q6gyXqM,&idPath=tUjNWyxIeUTa29YbWs-4QkvSwCLm6697GSlJk8n8I6o,"
+        },
+        {
+          "title": "ESPECIFICACIONES TECNICAS",
+          "fileType": "TDR_PDF",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=AaqdvuXkkbO4hjsioQaOLDYFbpeQgqD3XFEfEHxKq3g,&idPath=ksUNZQ_El7OXTjlTclx7VnCdJnysXCC5gMZZwYPnM_o,"
+        }
+      ],
+      "suggestedProducts": [
+        {
+          "sku": "VID0088",
+          "name": "TARJETA DE VIDEO ASUS TUF GAMING RTX5090 32GB GDDR7 - OC EDITION - PCIE 5.0 - DP/HDMI - BLACK (TUF-RTX5090-O32G-GAMING)",
+          "listPrice": 5874.7,
+          "standardCost": 4519,
+          "qtyAvailable": 3,
+          "requestedQty": 19,
+          "stockCoveragePct": 16
+        },
+        {
+          "sku": "VIG0301",
+          "name": "CÁMARA IP TP-LINK VIGI C350 - 5MP FULL COLOR - BALA EXTERIOR - 2.8 MM - IP67 (VIGI C350 2.8MM)",
+          "listPrice": 62,
+          "standardCost": 44.64,
+          "qtyAvailable": 0,
+          "requestedQty": 15,
+          "stockCoveragePct": 0
+        },
+        {
+          "sku": "SRV0104",
+          "name": "Servidor NAS QNAP TDS-h2489FU | 24 bahías U.2 NVMe + 2 M.2 | Rack | 2x16-cores | RAM 64GB | 25GbE + 2.5GbE",
+          "listPrice": 20415.4,
+          "standardCost": 14699.09,
+          "qtyAvailable": 0,
+          "requestedQty": 3,
+          "stockCoveragePct": 0
+        },
+        {
+          "sku": "RED1105",
+          "name": "SWITCH HPE ARUBA NETWORKING CX 6200F - 48 PUERTOS GIGABIT POE CLASE 4 740W - 4 SFP+ 10G - CAPA 3 APILABLE (JL728B)",
+          "listPrice": 8081,
+          "standardCost": 5818.32,
+          "qtyAvailable": 0,
+          "requestedQty": 3,
+          "stockCoveragePct": 0
+        },
+        {
+          "sku": "SRV0104",
+          "name": "Servidor NAS QNAP TDS-h2489FU | 24 bahías U.2 NVMe + 2 M.2 | Rack | 2x16-cores | RAM 64GB | 25GbE + 2.5GbE",
+          "listPrice": 20415.4,
+          "standardCost": 14699.09,
+          "qtyAvailable": 0,
+          "requestedQty": 10,
+          "stockCoveragePct": 0
+        }
+      ]
+    },
+    {
+      "code": "NIC-0160062620001-2026-00091",
+      "processType": "NIC",
+      "entityName": "EMPRESA PUBLICA MUNICIPAL DE MOVILIDAD DEL CANTON PAUTE EMOVPAUTE EP",
+      "entityRuc": "0160062620001",
+      "province": "AZUAY",
+      "canton": "PAUTE",
+      "title": "ADQUISICIÓN DE FIREWALL NGFW Y SWITCH ADMINISTRABLE 24P POE+ PARA LA PROTECCIÓN DE LA RED Y DATOS INSTITUCIONALES",
+      "status": "En Curso",
+      "publishedAt": "2026-12-18T11:37:00-05:00",
+      "deadlineAt": "2026-12-21T11:46:00-05:00",
+      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=vVdcrQxnfq_jFM4xr3l2-mczYCw0GkmK3fJr1yXnZN8,&op=0",
+      "priorityTier": "TIER_2",
+      "categoryCode": "REDES_SERVIDORES",
+      "categoryLabel": "REDES, SWITCHES Y SERVIDORES",
+      "categoryBadgeColor": "#4338CA",
+      "isHighlightedStar": false,
+      "hoursRemaining": 56,
+      "urgencyLevel": "HOLGADO",
+      "estimatedTicketUsd": 1336.5,
+      "winScoreTotal": 81,
+      "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
+      "warnings": [],
+      "items": [
+        {
+          "cpc": "452400017",
+          "description": "Appliance físico NGFW 25 Gbps firewall, 8x GbE + 2x SFP, licenciamiento 24 meses",
+          "unit": "Unidad",
+          "quantity": 1
+        },
+        {
+          "cpc": "452400017",
+          "description": "Switch administrable 24 puertos Gigabit PoE+ 370W + 4 SFP",
+          "unit": "Unidad",
+          "quantity": 1
+        }
+      ],
+      "attachments": [
+        {
+          "title": "TDR (Especificaciones Técnicas)",
+          "fileType": "TDR_PDF",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=aUDIABw2ktEz5q95cJnUIqeAVR_xMW1Kq5CAHJeVlRM,&idPath=yVkRpspo6pMvLsW3GAaiVmwxSTaN3v-F32OI65dyF9s,"
+        },
+        {
+          "title": "ANEXO Y FORMULARIO",
+          "fileType": "PROFORMA_FORM",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=I5FsSgOqIrl2FaNNCyxlVkWMNotSic3iBO7GwIUsAJc,&idPath=jae7Nji7zHcWvxXAnGGNaF7P5mFSgJOGhWxfYaxbq48,"
+        },
+        {
+          "title": "ORDEN DE COMPRA 2026",
+          "fileType": "ANEXO",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=jsAnSTQNFSgJd-e0vGXsruYsxWhoFtw0oloUcUCiB4Y,&idPath=bwBpwKUMYlUjsjMzPvr72K4D_pYFXGYqHln2jbmklN0,"
+        }
+      ],
+      "suggestedProducts": [
+        {
+          "sku": "SRV0058",
+          "name": "SERVIDOR NAS UGREEN NASYNC DH2300 - 2 BAHIAS SATA (2.5\"/3.5\" HASTA 64TB) - CPU ROCKCHIP RK3576 8-CORE - 4GB LPDDR4X - 32GB EMMC - LAN 1GBE / HDMI 4K 60HZ / USB-C / 2X USB 3.2 - NFC - SIN DISCOS - SPACE GRAY",
+          "listPrice": 292.5,
+          "standardCost": 225,
+          "qtyAvailable": 1,
+          "requestedQty": 1,
+          "stockCoveragePct": 100
+        },
+        {
+          "sku": "RED1148",
+          "name": "SWITCH HPE NETWORKING INSTANT ON 1840 - 48 PUERTOS GIGABIT (24 POE CLASE 4) 370W - 4 SFP - SMART ADMINISTRABLE (S5E31A)",
+          "listPrice": 1044,
+          "standardCost": 751.68,
+          "qtyAvailable": 0,
+          "requestedQty": 1,
+          "stockCoveragePct": 0
+        }
+      ]
+    },
+    {
+      "code": "NIC-1768152800001-2026-01206",
+      "processType": "NIC",
+      "entityName": "CORPORACION ELECTRICA DEL ECUADOR CELEC EP - TRANSELECTRIC",
+      "entityRuc": "1768152800001",
+      "province": "PICHINCHA",
+      "canton": "DISTRITO METROPOLITANO DE QUITO",
+      "title": "TRA ADQUISICIÓN DE 22 MONITORES DE ESCRITORIO (7x 32\" 4K + 15x 27\" QHD) PARA PERSONAL DE TELECOMUNICACIONES S.N.I. DE CELEC EP",
+      "status": "En Curso",
+      "publishedAt": "2026-12-17T13:00:00-05:00",
+      "deadlineAt": "2026-12-21T13:00:00-05:00",
+      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=tn2ZfOjZKMau9eOO9DJKDtviE06b4X1b13BtEFdq6GU,&op=0",
+      "priorityTier": "TIER_2",
+      "categoryCode": "MONITORES_PROYECTORES",
+      "categoryLabel": "MONITORES, PROYECTORES Y CONFERENCIA",
+      "categoryBadgeColor": "#334155",
+      "isHighlightedStar": false,
+      "hoursRemaining": 57.2,
+      "urgencyLevel": "HOLGADO",
+      "estimatedTicketUsd": 6372.35,
+      "winScoreTotal": 81,
+      "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
+      "warnings": [],
+      "items": [
+        {
+          "cpc": "452900015",
+          "description": "Monitor de escritorio 32 pulgadas LED/IPS resolución mínima 4K 3840x2160",
+          "unit": "Unidad",
+          "quantity": 7
+        },
+        {
+          "cpc": "452900015",
+          "description": "Monitor de escritorio 27 pulgadas LED/IPS resolución mínima QHD 2560x1440",
+          "unit": "Unidad",
+          "quantity": 15
+        }
+      ],
+      "attachments": [
+        {
+          "title": "ESPECIFICACIONES TECNICAS",
+          "fileType": "TDR_PDF",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=Ts8dusdXnfEZdBBeDmY5RaVEBkxBb8CwcRkuPGAhY_o,&idPath=0LrfipQWy3JHemq_pKuoIsWEEGK_FJQm9X_AJtM10Xo,"
+        },
+        {
+          "title": "ANEXOS A ESPECIFICACIONES",
+          "fileType": "ANEXO",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=Kv28CK7r6fIkklUxeN8hGQ0KX2NqDzhjXnP486AxGRc,&idPath=fXPZZKEehBaJbUoWJc6qZXlZ9c6rg7fCjo688N945Tk,"
+        },
+        {
+          "title": "MODELO ORDEN DE COMPRA",
+          "fileType": "PROFORMA_FORM",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=YaZK-nxLPnOcUYmoLfZT-pHQ0MEckCQZprlW-R_nyIE,&idPath=iFztjd16s3nYlPTBC4d29NJ1dyP9e8s4BlcsXNuOKb0,"
+        }
+      ],
+      "suggestedProducts": [
+        {
+          "sku": "MON0004",
+          "name": "MONITOR LG ULTRAGEAR 24G411B-B  24\" FHD (1920X1080) - 144HZ - IPS - 1MS GTG - SRGB 99% - ANTI-GLARE - HDR10 - HDMI/DP - BLACK",
+          "listPrice": 160.55,
+          "standardCost": 123.5,
+          "qtyAvailable": 5,
+          "requestedQty": 7,
+          "stockCoveragePct": 71
+        },
+        {
+          "sku": "MON0020",
+          "name": "MONITOR ROG STRIX XG27ACSR GEN2 - 27\" WQHD (2560X1440) - 220HZ - 0.3MS  - FAST IPS - DP/HDMI - BLACK",
+          "listPrice": 349.9,
+          "standardCost": 251.93,
+          "qtyAvailable": 0,
+          "requestedQty": 15,
+          "stockCoveragePct": 0
+        }
+      ]
+    }
+  ]
+}
