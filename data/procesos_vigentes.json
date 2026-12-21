@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T20:40:10.554Z",
+  "updatedAt": "2026-12-21T20:41:53.450Z",
   "totalQualified": 8,
   "processes": [
     {
@@ -157,7 +157,7 @@
       "categoryLabel": "★ ALMACENAMIENTO (DISCOS / SSD)",
       "categoryBadgeColor": "#059669",
       "isHighlightedStar": true,
-      "hoursRemaining": 21.5,
+      "hoursRemaining": 21.4,
       "urgencyLevel": "URGENTE_HOY",
       "estimatedTicketUsd": 79262.77,
       "winScoreTotal": 87,
@@ -274,7 +274,7 @@
       "categoryLabel": "★ COMPUTADORAS DESKTOP & WORKSTATIONS",
       "categoryBadgeColor": "#1D4ED8",
       "isHighlightedStar": true,
-      "hoursRemaining": 23.2,
+      "hoursRemaining": 23.1,
       "urgencyLevel": "URGENTE_HOY",
       "estimatedTicketUsd": 564.3,
       "winScoreTotal": 87,
@@ -642,7 +642,7 @@
       "categoryLabel": "IMPRESIÓN, ESCÁNERES, POS Y TÓNERS",
       "categoryBadgeColor": "#475569",
       "isHighlightedStar": false,
-      "hoursRemaining": 20.7,
+      "hoursRemaining": 20.6,
       "urgencyLevel": "URGENTE_HOY",
       "estimatedTicketUsd": 394.4,
       "winScoreTotal": 77,
