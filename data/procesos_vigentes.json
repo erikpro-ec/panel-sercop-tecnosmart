@@ -1,199 +1,179 @@
 {
-  "updatedAt": "2026-12-29T14:22:50.434Z",
-  "totalQualified": 14,
+  "updatedAt": "2026-12-29T16:43:47.651Z",
+  "totalQualified": 11,
   "processes": [
     {
-      "code": "NIC-0968599020001-2026-00461",
+      "code": "NIC-0660815590001-2026-00063",
       "processType": "NIC",
-      "entityName": "EMPRESA ELÉCTRICA PÚBLICA ESTRATÉGICA CORPORACIÓN NACIONAL DE ELECTRICIDAD CNEL EP",
-      "entityRuc": "0968599020001",
-      "province": "GUAYAS",
-      "canton": "MILAGRO",
-      "title": "MLG ADQUISICIÓN DE PARTES, REPUESTOS, SUMINISTROS Y PIEZAS DE COMPUTACIÓN PARA CNEL EP UN MILAGRO 2026 GTI",
+      "entityName": "ESTACION DE SERVICIOS ESPOCH GASOLINERA POLITECNICA EP",
+      "entityRuc": "0660815590001",
+      "province": "CHIMBORAZO",
+      "canton": "RIOBAMBA",
+      "title": "SUMINISTRO E INSTALACIÓN DE DISCO DURO CCTV 6TB 24/7 + DISCO 1TB HP M630 + MANTENIMIENTO IMPRESORAS EPSON L6270 Y HP M630",
       "status": "En Curso",
-      "publishedAt": "2026-12-28T19:05:00-05:00",
-      "deadlineAt": "2026-12-30T10:00:00-05:00",
-      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=zQ588YAnTrRZYymgPJBqdURsOtJHel03Rpk5365zyNo,&op=0",
+      "publishedAt": "2026-12-29T11:30:00-05:00",
+      "deadlineAt": "2026-12-30T11:31:00-05:00",
+      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=QOcp8o9dLtg2gPijZelmeAmNQYyrNMNPCpAQJYQ23Vo,&op=0",
+      "priorityTier": "P1_STAR",
+      "categoryCode": "ALMACENAMIENTO",
+      "categoryLabel": "★ ALMACENAMIENTO (DISCOS / SSD)",
+      "categoryBadgeColor": "#059669",
+      "isHighlightedStar": true,
+      "hoursRemaining": 23.8,
+      "urgencyLevel": "URGENTE_HOY",
+      "estimatedTicketUsd": 425.74,
+      "winScoreTotal": 85,
+      "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
+      "tdrNotes": "Publicado hoy 11:30 en Riobamba. Incluye Disco Duro Videovigilancia 6TB 24/7 (WD Purple / Seagate SkyHawk) + disco 1TB + cambio cabezal y caja T04D1 Epson L6270 en sitio.",
+      "warnings": [
+        "Exige instalación en sitio en CHIMBORAZO (fuera de cobertura directa Costa; validar subcontrato local antes de ofertar)."
+      ],
+      "items": [
+        {
+          "cpc": "871300011",
+          "description": "Suministro e instalación Disco Duro Videovigilancia CCTV 6TB 24/7 nuevo",
+          "unit": "Unidad",
+          "quantity": 1
+        },
+        {
+          "cpc": "871300011",
+          "description": "Mantenimiento Impresora HP LaserJet M630 + sustitución disco duro 1TB",
+          "unit": "Unidad",
+          "quantity": 1
+        },
+        {
+          "cpc": "871300011",
+          "description": "Mantenimiento Impresora Epson L6270 + caja mantenimiento T04D1 + cabezal original",
+          "unit": "Unidad",
+          "quantity": 1
+        }
+      ],
+      "attachments": [
+        {
+          "title": "ESPECIFICACIONES TECNICAS",
+          "fileType": "TDR_PDF",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=O78ODlOT3bbJthNSJdF9_ZW-6Fee3IivP12IGt4RxgE,&idPath=PL5nPdByAtOZN-u5miFVEEqOlSHNiQaSVSE-4cxuQf8,"
+        },
+        {
+          "title": "ANEXO I - PERFIL DEL PROVEEDOR",
+          "fileType": "PROFORMA_FORM",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=tkFvpQavl_ZbBBmkOWGR5WQBBEdtnjlugVl0JjyZWKA,&idPath=2wa09Mn0jYskGolPf1FjxR7ib3Ia4hiPVQqtxx3oYNA,"
+        },
+        {
+          "title": "INFORME DE NECESIDAD",
+          "fileType": "ANEXO",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=a3kwnMgnoneRQNMm44jC8DGh25Fnt90tqBP0jcHnFCw,&idPath=7fQ6-9fK59-bymOK5ZUCLHBaleGH9856Uwyk8QZSuFY,"
+        }
+      ],
+      "suggestedProducts": [
+        {
+          "sku": "HDD0045",
+          "name": "DISCO DURO EXTERNO ADATA HD330 2TB - 2.5\" - USB 3.2 GEN 1 (5GBPS) - ANTIGOLPES / SENSOR DE IMPACTO - CIFRADO AES 256-BIT - BLUE (AHD330-2TU31-CBL)",
+          "listPrice": 165.37,
+          "standardCost": 127.21,
+          "qtyAvailable": 1,
+          "requestedQty": 1,
+          "stockCoveragePct": 100
+        },
+        {
+          "sku": "HDD0045",
+          "name": "DISCO DURO EXTERNO ADATA HD330 2TB - 2.5\" - USB 3.2 GEN 1 (5GBPS) - ANTIGOLPES / SENSOR DE IMPACTO - CIFRADO AES 256-BIT - BLUE (AHD330-2TU31-CBL)",
+          "listPrice": 165.37,
+          "standardCost": 127.21,
+          "qtyAvailable": 1,
+          "requestedQty": 1,
+          "stockCoveragePct": 100
+        }
+      ]
+    },
+    {
+      "code": "NIC-1160001050001-2026-00113",
+      "processType": "NIC",
+      "entityName": "GOBIERNO AUTONOMO DESCENTRALIZADO MUNICIPAL DE PUYANGO",
+      "entityRuc": "1160001050001",
+      "province": "LOJA",
+      "canton": "PUYANGO",
+      "title": "ADQUISICIÓN DE REPUESTOS Y COMPONENTES (3x CORE i5-8400, 3x MAINBOARD H310 LGA1151, 3x RAM 8GB DDR4, 2x ANTENA CPE710 5GHz, 1x BATERÍA DELL 68Wh, 1x IMPRESORA TINTA CONTINUA)",
+      "status": "En Curso",
+      "publishedAt": "2026-12-29T10:12:00-05:00",
+      "deadlineAt": "2026-12-30T10:15:00-05:00",
+      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=hS1CVT05ooqv5NA3YyhLeYZvoA_JO7LJ13HnY1i9uyc,&op=0",
       "priorityTier": "P1_STAR",
       "categoryCode": "PARTES_Y_PIEZAS",
       "categoryLabel": "★ PARTES, PIEZAS Y REPUESTOS",
       "categoryBadgeColor": "#B45309",
       "isHighlightedStar": true,
-      "hoursRemaining": 24.6,
-      "urgencyLevel": "PROXIMO_48H",
-      "estimatedTicketUsd": 1602.3,
-      "winScoreTotal": 100,
+      "hoursRemaining": 22.5,
+      "urgencyLevel": "URGENTE_HOY",
+      "estimatedTicketUsd": 261.9,
+      "winScoreTotal": 84,
       "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
+      "tdrNotes": "Publicado hoy 10:12. 6 ítems bien definidos: 3x Core i5-8400 + 3x H310 LGA1151 + 3x RAM 8GB DDR4 + 2x TP-Link CPE710 23dBi + 1x Batería Dell 68Wh + 1x Impresora tinta continua WiFi/Ethernet 30ppm.",
       "warnings": [],
       "items": [
         {
-          "cpc": "452900031",
-          "description": "ADAPTADOR USB 3.0 A RJ45 GIGABIT",
-          "unit": "Unidad",
-          "quantity": 4
-        },
-        {
-          "cpc": "452900031",
-          "description": "CABLE HDMI 1.8 MT",
-          "unit": "Metro",
-          "quantity": 10
-        },
-        {
-          "cpc": "452900031",
-          "description": "FUENTE DE PODER ATX 850W SATA/IDE 20+4 PINES",
-          "unit": "Unidad",
-          "quantity": 5
-        },
-        {
-          "cpc": "452900031",
-          "description": "MOUSE ERGONÓMICO USB 1000DPI",
-          "unit": "Unidad",
-          "quantity": 10
-        },
-        {
-          "cpc": "452900031",
-          "description": "PROTECTOR CONTRA SOBRETENSIÓN 12 TOMAS RJ45, USB, COAXIAL",
+          "cpc": "621840012",
+          "description": "Procesador Intel Core i5-8400 2.8GHz con cooler (LGA 1151)",
           "unit": "Unidad",
           "quantity": 3
         },
         {
-          "cpc": "452900031",
-          "description": "CABLE UTP CAT 6 305 METROS",
-          "unit": "Metro",
+          "cpc": "621840012",
+          "description": "Mainboard H310 8va Gen mATX Socket 1151 2xDDR4 M.2 VGA HDMI",
+          "unit": "Unidad",
+          "quantity": 3
+        },
+        {
+          "cpc": "621840012",
+          "description": "Memoria RAM 8GB DDR4 2666MHz UDIMM 1.2V",
+          "unit": "Unidad",
+          "quantity": 3
+        },
+        {
+          "cpc": "621840012",
+          "description": "Antena TP-Link CPE710 23dBi 5GHz Outdoor",
+          "unit": "Unidad",
+          "quantity": 2
+        },
+        {
+          "cpc": "621840012",
+          "description": "Batería Portátil Dell 68Wh Standard",
+          "unit": "Unidad",
           "quantity": 1
         },
         {
-          "cpc": "452900031",
-          "description": "CABLE UTP CAT 6A 305 METROS",
-          "unit": "Metro",
+          "cpc": "621840012",
+          "description": "Impresora sistema tinta continuo de fábrica, WiFi, Ethernet, 30 ppm, color",
+          "unit": "Unidad",
           "quantity": 1
-        },
-        {
-          "cpc": "452900031",
-          "description": "CAPUCHONES PARA UTP CAT 6 X 100",
-          "unit": "Unidad",
-          "quantity": 2
-        },
-        {
-          "cpc": "452900031",
-          "description": "CAPUCHONES PARA UTP CAT 6A X 100",
-          "unit": "Unidad",
-          "quantity": 2
-        },
-        {
-          "cpc": "452900031",
-          "description": "CONECTORES RJ45 CAT 6 X 100",
-          "unit": "Unidad",
-          "quantity": 2
         }
       ],
       "attachments": [
         {
-          "title": "ESPECIFICACIONES TECNICAS Y ANEXOS",
+          "title": "TERMINOS DE REFERENCIA",
           "fileType": "TDR_PDF",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=iIQZMFpXhi9NCNOl3m9ehuh4Zx9UptnwHee268s4dYg,&idPath=hUVM_WfEr8pv-O2MbuJ-8aG6_r7mv9LIr-jfVuD0hJs,"
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=-Ko9BBcG6Pu8feeBvUDpX1CX26SAkMloQ3v1pKX5-0o,&idPath=yNlhaLABbkO5RNSM6zhQon1DDe3SOdKCniid6AKf3_E,"
         },
         {
-          "title": "ORDEN DE COMPRA MODELO",
+          "title": "ANEXO OBLIGATORIO",
           "fileType": "PROFORMA_FORM",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=BK2YESQU9vO4nm2JUWS1q79nbqWRc4rEXvv6aobM1sE,&idPath=06D3KBux2h1JFWx-pXOQGJxD0ZXwZKSSYc02kMv1Fno,"
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=cezCzvIXkO4AigYDzYcbSz8nCHLM0pmldT3Xp3u2ABU,&idPath=CkTJvXvvXBI-WqP5oF4lE-hsfg8fqc88IiqyjGNgwZY,"
         },
         {
           "title": "INFORME DE NECESIDAD",
           "fileType": "ANEXO",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=KcCpKwp-W6coY0ZYkdY4QP0GNrAZmSX9q4Tj0zsRguQ,&idPath=3IZNnFW23OGJCg57WvnYV_GgQs7ZqgkCKBxTrz7xp2A,"
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=kjcbG0hqFDq-ppdeGIpkul8JGIkXCTY5rYIjoVKrszw,&idPath=KF_5bUcpbS1XnDtJP6Vl8wOeGziGkpKlQwFyX6JZSbU,"
         }
       ],
       "suggestedProducts": [
         {
-          "sku": "RAM0021",
-          "name": "RAM CRUCIAL PRO OVERCLOCKING 16GB 6000MT/S - DDR5 - CL36 ) - UDIMM - INTEL XMP 3.0 / AMD EXPO - WHITE (CP2K16G60C36U5W)",
-          "listPrice": 318.5,
-          "standardCost": 245,
-          "qtyAvailable": 6,
-          "requestedQty": 4,
-          "stockCoveragePct": 100
-        },
-        {
-          "sku": "PSU0018",
-          "name": "FUENTE DE PODER ATX MSI MAG A600DN II 600W - 80 PLUS - VENTILADOR 120MM - CABLES PLANOS - BLACK (306-7ZPVB23-CE0)",
-          "listPrice": 1,
-          "standardCost": 39,
-          "qtyAvailable": 20,
-          "requestedQty": 10,
-          "stockCoveragePct": 100
-        },
-        {
-          "sku": "PSU0013",
-          "name": "FUENTE DE PODER ATX QUASAD XS-850 - 500W - NO MODULAR - VENTILADOR 80MM - ENTRADA AC 115V - BLACK",
-          "listPrice": 23.34,
-          "standardCost": 17.96,
-          "qtyAvailable": 10,
-          "requestedQty": 5,
-          "stockCoveragePct": 100
-        },
-        {
-          "sku": "CAS0127",
-          "name": "CASE COMBO INFINYTEK 5200 - TECLADO/MOUSE/PARLANTES - FUENTE 850W - ATX - BLACK",
-          "listPrice": 1,
-          "standardCost": 30.51,
-          "qtyAvailable": 5,
-          "requestedQty": 10,
-          "stockCoveragePct": 50
-        },
-        {
-          "sku": "ACC0536",
-          "name": "Adaptador Tomacorriente con protección de sobretensión Forza FWT-331USBC 3 tomas NEMA + 2 USB-A + 1 USB-C",
-          "listPrice": 11.8,
-          "standardCost": 9.09,
-          "qtyAvailable": 4,
+          "sku": "RAM0074",
+          "name": "RAM HIKSEMI 8GB 3200MHz DDR4 UDIMM (retrocompatible 2666MHz) — [✅ Cumple (2 uds + 2x RAM0006 Corsair LPX 8GB $90 en stock GYE)]",
+          "listPrice": 87.3,
+          "standardCost": 67.13,
+          "qtyAvailable": 2,
           "requestedQty": 3,
-          "stockCoveragePct": 100
-        },
-        {
-          "sku": "CAB0082",
-          "name": "Cable de red UTP CAT 5e por metros",
-          "listPrice": 0.1,
-          "standardCost": 0.1,
-          "qtyAvailable": 120,
-          "requestedQty": 1,
-          "stockCoveragePct": 100
-        },
-        {
-          "sku": "CAB0082",
-          "name": "Cable de red UTP CAT 5e por metros",
-          "listPrice": 0.1,
-          "standardCost": 0.1,
-          "qtyAvailable": 120,
-          "requestedQty": 1,
-          "stockCoveragePct": 100
-        },
-        {
-          "sku": "CAS0182",
-          "name": "KIT CASE ALCATROZ MILLENIA AZZURA ECO M900 NEGRO (uATX) + FUENTE VOLTRON 250W 80+ BRONCE",
-          "listPrice": 26,
-          "standardCost": 22.08,
-          "qtyAvailable": 7,
-          "requestedQty": 2,
-          "stockCoveragePct": 100
-        },
-        {
-          "sku": "CAS0182",
-          "name": "KIT CASE ALCATROZ MILLENIA AZZURA ECO M900 NEGRO (uATX) + FUENTE VOLTRON 250W 80+ BRONCE",
-          "listPrice": 26,
-          "standardCost": 22.08,
-          "qtyAvailable": 7,
-          "requestedQty": 2,
-          "stockCoveragePct": 100
-        },
-        {
-          "sku": "CAS0182",
-          "name": "KIT CASE ALCATROZ MILLENIA AZZURA ECO M900 NEGRO (uATX) + FUENTE VOLTRON 250W 80+ BRONCE",
-          "listPrice": 26,
-          "standardCost": 22.08,
-          "qtyAvailable": 7,
-          "requestedQty": 2,
-          "stockCoveragePct": 100
+          "stockCoveragePct": 67
         }
       ]
     },
@@ -204,26 +184,27 @@
       "entityRuc": "1865044020001",
       "province": "TUNGURAHUA",
       "canton": "AMBATO",
-      "title": "ADQUISICIÓN DE RELOJ BIOMÉTRICO (ROSTROS/HUELLAS/TARJETAS, IP65, TCP/IP, WIFI) PARA BODEGA DEL CBA",
+      "title": "ADQUISICIÓN DE RELOJ BIOMÉTRICO (200K REGISTROS, 6000 ROSTROS, 8000 HUELLAS, 8000 TARJETAS, TFT 4.3\", IP65, LINUX, TCP/IP, WIFI)",
       "status": "En Curso",
       "publishedAt": "2026-12-28T13:00:00-05:00",
       "deadlineAt": "2026-12-30T13:00:00-05:00",
-      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=p7F2a2SndV-5680StyzhcW1Vop8xkGBZOfubmeG3IoA,&op=0",
+      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=ewuC5mw3AznzMhutjGTaGTQ9TfsfYc78Fku6azXZkWo,&op=0",
       "priorityTier": "P1_STAR",
       "categoryCode": "VIDEOVIGILANCIA",
       "categoryLabel": "★ VIDEOVIGILANCIA Y BIOMETRÍA",
       "categoryBadgeColor": "#EA580C",
       "isHighlightedStar": true,
-      "hoursRemaining": 27.6,
+      "hoursRemaining": 25.3,
       "urgencyLevel": "PROXIMO_48H",
-      "estimatedTicketUsd": 15.2,
-      "winScoreTotal": 97,
+      "estimatedTicketUsd": 384.9,
+      "winScoreTotal": 80,
       "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
+      "tdrNotes": "Especificaciones idénticas a ZKTeco SpeedFace-V4L / ProFace X / uFace800 con protección IP65, Linux, 6.000 rostros, 8.000 huellas, 8.000 tarjetas, 200.000 registros y fuente 12V 3A.",
       "warnings": [],
       "items": [
         {
           "cpc": "452300051",
-          "description": "Reloj biométrico 200.000 registros, 6000 rostros, 8000 huellas, 8000 tarjetas",
+          "description": "Reloj biométrico Linux, TFT 4.3\", 200.000 registros, 6000 rostros, 8000 huellas, 8000 tarjetas, IP65, TCP/IP, WiFi, 12V 3A",
           "unit": "Unidad",
           "quantity": 1
         }
@@ -232,505 +213,23 @@
         {
           "title": "ESPECIFICACIONES TECNICAS",
           "fileType": "TDR_PDF",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=m_hr1YUT7OvBtJvuUGxokvng_o7iU9NgeK57lvs0Xd8,&idPath=om5gDyMAvnegllQMuwicYPaA5gSGCR6s_D7YeNBno7g,"
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=3VjjA48ZNdEZV7dggrSSbfwcGFpla7kp_GrmMB9cCC8,&idPath=wgVAVMm2C5TrR8_2hPZ57s1WRgkSvlkrjDfe7AXM58M,"
         },
         {
           "title": "PROYECTO ORDEN DE COMPRA",
           "fileType": "PROFORMA_FORM",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=c1fnmFE4UNFjLoa9IQhCni6XUdb-Fika9r5U9w1kROM,&idPath=Sl9Qq14nI5PaS25aa6P0xVmjpqLyv6AFTakZ1hkdbO4,"
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=x8nNvQDcGrfUAs0VeAkkBrnm0t0fTx_9EjgkQYkqmqM,&idPath=O4hJNcnCw_TC132UGSAL2VLlwT6qNAe9IXk4MuSJcXs,"
         }
       ],
       "suggestedProducts": [
         {
-          "sku": "ELE0449",
-          "name": "PROTECTOR DE VOLTAJE FORZA ZION FVP-0200C / 18000A / 1400 JOULES - 110v - 2 Coaxial",
-          "listPrice": 15.2,
-          "standardCost": 11.71,
-          "qtyAvailable": 4,
+          "sku": "POS0077",
+          "name": "BIOMETRICO CONTROL DE ACCESO Y ASISTENCIA ZKTECO uFace800 — [⚠️ Verificar grado IP65 y 6.000 rostros en ficha técnica (cotizar ZKTeco SpeedFace-V4L/M4 IP65 bajo pedido)]",
+          "listPrice": 384.9,
+          "standardCost": 296.1,
+          "qtyAvailable": 0,
           "requestedQty": 1,
-          "stockCoveragePct": 100
-        }
-      ]
-    },
-    {
-      "code": "NC-1798194735001-2026-00035",
-      "processType": "NCO",
-      "entityName": "MINISTERIO DEL INTERIOR",
-      "entityRuc": "1798194735001",
-      "province": "PICHINCHA",
-      "canton": "DISTRITO METROPOLITANO DE QUITO",
-      "title": "ADQUISICIÓN DE EQUIPOS INFORMÁTICOS (PORTÁTILES) Y LICENCIAS PARA EL MDI A NIVEL NACIONAL",
-      "status": "En Curso",
-      "publishedAt": "2026-12-16T10:53:00-05:00",
-      "deadlineAt": "2027-01-28T10:00:00-05:00",
-      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=2Uxb9Vt5mHfXgvxoP_Xy3ab6F4Orb8wK2cbyAThZAJc,&op=0",
-      "priorityTier": "P1_STAR",
-      "categoryCode": "LAPTOPS",
-      "categoryLabel": "★ LAPTOPS / PORTÁTILES",
-      "categoryBadgeColor": "#7C3AED",
-      "isHighlightedStar": true,
-      "hoursRemaining": 720.6,
-      "urgencyLevel": "HOLGADO",
-      "estimatedTicketUsd": 15.12,
-      "winScoreTotal": 97,
-      "commercialStrategyNote": "ESTUDIO DE MERCADO (NCO): Cotizar con margen institucional saludable (+15%) para proteger el presupuesto referencial de la futura Subasta Inversa (SIE) y activar seguimiento.",
-      "warnings": [],
-      "items": [
-        {
-          "cpc": "452200012",
-          "description": "Portátiles, equipos informáticos y licencias para el MDI a nivel nacional",
-          "unit": "Global",
-          "quantity": 1
-        }
-      ],
-      "attachments": [
-        {
-          "title": "SOLICITUD DE OFERTAS",
-          "fileType": "TDR_PDF",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=2yqQ9S_BITvTeRTTvVBRHSiO5VoQ-UgLLAdnOMgG-Vk,&idPath=8_7S1XyJGBESy1-j3Qw1cLKvz187vBWNmM2Dp6AXPfU,"
-        },
-        {
-          "title": "FORMULARIOS",
-          "fileType": "PROFORMA_FORM",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=kSH6IEXPj06gzCxk-LJQJYJXY2M7XQduo8lGvQOSm3s,&idPath=aiEbRSwccVaf5z2N1HAuMRFbwJN30B6dKcfoOLDbouM,"
-        },
-        {
-          "title": "AVISO ESPECIFICO",
-          "fileType": "ANEXO",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=b3S2PuKUQsFPcjEB0GPTbIOcQlkTKcrRbm9Euc31hnU,&idPath=uE_HTOSmMJ95FC0jdEXl5W6Omz8qAKqRwZyCMWQey7c,"
-        }
-      ],
-      "suggestedProducts": [
-        {
-          "sku": "ACC0112",
-          "name": "STAND BASE PARA LAPTOP POTENZZA FAN 06 - 6 FAN 60MM - 4 NIVELES - 2 PUERTOS USB - HASTA 15.6\" - BLACK (FAN 06)",
-          "listPrice": 15.12,
-          "standardCost": 11.63,
-          "qtyAvailable": 8,
-          "requestedQty": 1,
-          "stockCoveragePct": 100
-        }
-      ]
-    },
-    {
-      "code": "NIC-1760006000001-2026-00103",
-      "processType": "NIC",
-      "entityName": "INSTITUTO NACIONAL DE PATRIMONIO CULTURAL (INPC ZONAL 6)",
-      "entityRuc": "1760006000001",
-      "province": "AZUAY",
-      "canton": "CUENCA",
-      "title": "ADQUISICIÓN DE REPUESTOS Y ACCESORIOS TECNOLÓGICOS (PATCH CORDS CAT6, HUB USB-C, SPLITTER HDMI, SOPORTES LAPTOP, DIADEMAS)",
-      "status": "En Curso",
-      "publishedAt": "2026-07-27T15:00:00-05:00",
-      "deadlineAt": "2027-08-02T15:00:00-05:00",
-      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=Heuj719PgK2BjbijB5SmiS1X83FS_x2A6N6hUeB0_W0,&op=0",
-      "priorityTier": "P1_STAR",
-      "categoryCode": "LAPTOPS",
-      "categoryLabel": "★ LAPTOPS / PORTÁTILES",
-      "categoryBadgeColor": "#7C3AED",
-      "isHighlightedStar": true,
-      "hoursRemaining": 5189.6,
-      "urgencyLevel": "HOLGADO",
-      "estimatedTicketUsd": 3802.74,
-      "winScoreTotal": 89,
-      "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
-      "warnings": [
-        "Verificar liberación/no disponibilidad en Catálogo Electrónico SERCOP (configuración parece estándar)."
-      ],
-      "items": [
-        {
-          "cpc": "441802013",
-          "description": "Batería recargable 9V",
-          "unit": "Unidad",
-          "quantity": 2
-        },
-        {
-          "cpc": "461220012",
-          "description": "Cargador de pila AA/AAA/9V",
-          "unit": "Unidad",
-          "quantity": 1
-        },
-        {
-          "cpc": "452900021",
-          "description": "Hub USB multipuerto USB / USB-C",
-          "unit": "Unidad",
-          "quantity": 1
-        },
-        {
-          "cpc": "4529000116",
-          "description": "Cables Patch Cord Cat 6 - 3m",
-          "unit": "Unidad",
-          "quantity": 15
-        },
-        {
-          "cpc": "4529000116",
-          "description": "Cables Patch Cord Cat 6 - 1m",
-          "unit": "Unidad",
-          "quantity": 10
-        },
-        {
-          "cpc": "4529000116",
-          "description": "Cables Patch Cord Cat 6 - 50cm",
-          "unit": "Unidad",
-          "quantity": 10
-        },
-        {
-          "cpc": "452900031",
-          "description": "Auricular diadema con micrófono PC / Bluetooth",
-          "unit": "Unidad",
-          "quantity": 3
-        },
-        {
-          "cpc": "472200342",
-          "description": "Splitter HDMI 1 entrada 4 salidas",
-          "unit": "Unidad",
-          "quantity": 1
-        },
-        {
-          "cpc": "452300015",
-          "description": "Cable HDMI 3m",
-          "unit": "Unidad",
-          "quantity": 1
-        },
-        {
-          "cpc": "4529000122",
-          "description": "Soporte giratorio ajustable para laptop 14\" a 17\"",
-          "unit": "Unidad",
-          "quantity": 3
-        }
-      ],
-      "attachments": [
-        {
-          "title": "TDR - REPUESTOS Y ACCESORIOS",
-          "fileType": "TDR_PDF",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=VN3ifn31UEs-l0i83ck-yLRXieTfTc2MVwFbdM-yco0,&idPath=DfZfRNQ1w0yvrvPbpNPd4uB6nv7jPbZn_zg6huQKdUQ,"
-        },
-        {
-          "title": "INFORME DETERMINACION NECESIDAD",
-          "fileType": "ANEXO",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=X-stMbe4AoC4fn0VpxRJl-8hsq0QGahTvLdC0wp1seg,&idPath=ISp_iIQVV9IKIP3AfgAA1JtuJVKkBuAscYU0OaN-Q1k,"
-        }
-      ],
-      "suggestedProducts": [
-        {
-          "sku": "ELE0467",
-          "name": "BATERIA POWEST FL-1290 12V 9AH PARA UPS",
-          "listPrice": 20.9,
-          "standardCost": 15.62,
-          "qtyAvailable": 30,
-          "requestedQty": 2,
-          "stockCoveragePct": 100
-        },
-        {
-          "sku": "ACC0228",
-          "name": "BATERIA PILA CR2032 PARA MAINBOARD",
-          "listPrice": 0.9,
-          "standardCost": 0.65,
-          "qtyAvailable": 12,
-          "requestedQty": 1,
-          "stockCoveragePct": 100
-        },
-        {
-          "sku": "ACC1342",
-          "name": "POWER BANK PHILCO FLP8202CB  - 20000MAH - USB-A/USB-C - BLACK",
-          "listPrice": 21.7,
-          "standardCost": 16.68,
-          "qtyAvailable": 19,
-          "requestedQty": 1,
-          "stockCoveragePct": 100
-        },
-        {
-          "sku": "CAB0377",
-          "name": "CABLE PATCH CORD 10 METROS CAT 5E EVL - BLUE/GRAY (UTP-5EOGR-10M)",
-          "listPrice": 1.7,
-          "standardCost": 1.31,
-          "qtyAvailable": 9,
-          "requestedQty": 15,
-          "stockCoveragePct": 60
-        },
-        {
-          "sku": "CAB0377",
-          "name": "CABLE PATCH CORD 10 METROS CAT 5E EVL - BLUE/GRAY (UTP-5EOGR-10M)",
-          "listPrice": 1.7,
-          "standardCost": 1.31,
-          "qtyAvailable": 9,
-          "requestedQty": 10,
-          "stockCoveragePct": 90
-        },
-        {
-          "sku": "CAB0377",
-          "name": "CABLE PATCH CORD 10 METROS CAT 5E EVL - BLUE/GRAY (UTP-5EOGR-10M)",
-          "listPrice": 1.7,
-          "standardCost": 1.31,
-          "qtyAvailable": 9,
-          "requestedQty": 10,
-          "stockCoveragePct": 90
-        },
-        {
-          "sku": "CAB0478",
-          "name": "CABLE DE AUDIO PARA MICRÓFONO  XLR-H A XLR-M DE 30 METROS",
-          "listPrice": 43.3,
-          "standardCost": 33.27,
-          "qtyAvailable": 3,
-          "requestedQty": 3,
-          "stockCoveragePct": 100
-        },
-        {
-          "sku": "PSU0013",
-          "name": "FUENTE DE PODER ATX QUASAD XS-850 - 500W - NO MODULAR - VENTILADOR 80MM - ENTRADA AC 115V - BLACK",
-          "listPrice": 23.34,
-          "standardCost": 17.96,
-          "qtyAvailable": 10,
-          "requestedQty": 1,
-          "stockCoveragePct": 100
-        },
-        {
-          "sku": "CAB0524",
-          "name": "CABLE HDMI (M) A HDMI (M) UNNO TEKNO - 50FT/15M (CB4150BK)",
-          "listPrice": 19.5,
-          "standardCost": 14.97,
-          "qtyAvailable": 5,
-          "requestedQty": 1,
-          "stockCoveragePct": 100
-        },
-        {
-          "sku": "LAP0039",
-          "name": "LAPTOP ASUS TUF GAMING F16 FX607VJR-TU301 - INTEL CORE 5 205H - 8GB DDR5 - 512GB SSD NVME - NVIDIA RTX 3050 6GB GDDR6 - 16\" FHD+ 1920X1200 IPS 144HZ - TECLADO ES RGB - FREEDOS / WINDOWS 11 - MECHA GRAY",
-          "listPrice": 1168.7,
-          "standardCost": 899,
-          "qtyAvailable": 2,
-          "requestedQty": 3,
-          "stockCoveragePct": 67
-        }
-      ]
-    },
-    {
-      "code": "NIC-0260000250001-2026-00188",
-      "processType": "NIC",
-      "entityName": "GOBIERNO AUTÓNOMO DESCENTRALIZADO DEL CANTÓN GUARANDA",
-      "entityRuc": "0260000250001",
-      "province": "BOLIVAR",
-      "canton": "GUARANDA",
-      "title": "ADQUISICIÓN DE EQUIPOS DE CÓMPUTO PARA LA DIRECCIÓN DE MOVILIDAD Y TRANSPORTE DEL GAD GUARANDA",
-      "status": "En Curso",
-      "publishedAt": "2026-12-28T12:30:00-05:00",
-      "deadlineAt": "2026-12-29T12:31:00-05:00",
-      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=-oPpmfg8NIxt4Vt-Fhu57ZNZv44Hqr3yYeciae4EwRw,&op=0",
-      "priorityTier": "P1_STAR",
-      "categoryCode": "DESKTOP",
-      "categoryLabel": "★ COMPUTADORAS DESKTOP & WORKSTATIONS",
-      "categoryBadgeColor": "#1D4ED8",
-      "isHighlightedStar": true,
-      "hoursRemaining": 3.1,
-      "urgencyLevel": "URGENTE_HOY",
-      "estimatedTicketUsd": 292.5,
-      "winScoreTotal": 88,
-      "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
-      "warnings": [],
-      "items": [
-        {
-          "cpc": "4523000812",
-          "description": "Computador de escritorio / Equipos de cómputo según especificaciones técnicas",
-          "unit": "Unidad",
-          "quantity": 1
-        }
-      ],
-      "attachments": [
-        {
-          "title": "ESPECIFICACIONES TECNICAS",
-          "fileType": "TDR_PDF",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=4dhyMSKWDGByM1plnrnDXGr0CqAL-FVmfFom1rnMZOw,&idPath=rKBQUJ2m7lsI2onSU_yGpXGzEQawbEksQvnCavoGcUM,"
-        },
-        {
-          "title": "INFORME DE NECESIDAD",
-          "fileType": "ANEXO",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=tdokwSPYBQ2ToKFBtRv6v2iaZqp_pqMv4LI88EwFLJA,&idPath=A6hgQp4T0DWHi0ysG6wzsMIcUhe1hybGTpSBCzkTg_U,"
-        }
-      ],
-      "suggestedProducts": [
-        {
-          "sku": "SRV0058",
-          "name": "SERVIDOR NAS UGREEN NASYNC DH2300 - 2 BAHIAS SATA (2.5\"/3.5\" HASTA 64TB) - CPU ROCKCHIP RK3576 8-CORE - 4GB LPDDR4X - 32GB EMMC - LAN 1GBE / HDMI 4K 60HZ / USB-C / 2X USB 3.2 - NFC - SIN DISCOS - SPACE GRAY",
-          "listPrice": 292.5,
-          "standardCost": 225,
-          "qtyAvailable": 1,
-          "requestedQty": 1,
-          "stockCoveragePct": 100
-        }
-      ]
-    },
-    {
-      "code": "NIC-0160044640001-2026-00058",
-      "processType": "NIC",
-      "entityName": "CONSEJO CANTONAL DE SALUD CUENCA",
-      "entityRuc": "0160044640001",
-      "province": "AZUAY",
-      "canton": "CUENCA",
-      "title": "ADQUISICIÓN DE PROCESADOR CPU DE ALTO RENDIMIENTO Y PAQUETE DE PROGRAMAS PARA DISEÑO Y EDICIÓN DE VIDEO",
-      "status": "En Curso",
-      "publishedAt": "2026-12-28T13:44:00-05:00",
-      "deadlineAt": "2026-12-29T14:00:00-05:00",
-      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=JLk6p3ZiCuIwvsS-mqS7vCqdT_tOV5T5eIjxd6E1kD8,&op=0",
-      "priorityTier": "P1_STAR",
-      "categoryCode": "PARTES_Y_PIEZAS",
-      "categoryLabel": "★ PARTES, PIEZAS Y REPUESTOS",
-      "categoryBadgeColor": "#B45309",
-      "isHighlightedStar": true,
-      "hoursRemaining": 4.6,
-      "urgencyLevel": "URGENTE_HOY",
-      "estimatedTicketUsd": 203.65,
-      "winScoreTotal": 88,
-      "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
-      "warnings": [],
-      "items": [
-        {
-          "cpc": "4529000111",
-          "description": "Procesador CPU de alto rendimiento y paquete de programas para diseño y edición de video profesional",
-          "unit": "Unidad",
-          "quantity": 1
-        }
-      ],
-      "attachments": [
-        {
-          "title": "TERMINOS DE REFERENCIA",
-          "fileType": "TDR_PDF",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=z4oo79qrnhwxosGbdKtRYFGbsveIz4CVg3vlv-La9is,&idPath=tjtMVptfSIfKHK4VuOT0sKzBICS3JwWsDUUBQLr3GTs,"
-        },
-        {
-          "title": "INFORME DE NECESIDAD",
-          "fileType": "ANEXO",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=r3xQvnn7WZQtFkoUC2RSi9EFRghOIgRR2IJDJaDwuvc,&idPath=n-wNE5Qs2LRjyB8IFGmH38vvjGRurRggRuy0K2O7HvY,"
-        }
-      ],
-      "suggestedProducts": [
-        {
-          "sku": "CPU0010",
-          "name": "PROCESADOR INTEL CORE i5-14400F - 2.5GHZ - 14TH - LGA1700 - UHD770 - 10 CORES - 20MB CACHE - WITHOUT BOX",
-          "listPrice": 203.65,
-          "standardCost": 156.65,
-          "qtyAvailable": 5,
-          "requestedQty": 1,
-          "stockCoveragePct": 100
-        }
-      ]
-    },
-    {
-      "code": "NC-1660000170001-2026-00418",
-      "processType": "NCO",
-      "entityName": "GOBIERNO AUTONOMO DESCENTRALIZADO PROVINCIAL DE PASTAZA",
-      "entityRuc": "1660000170001",
-      "province": "PASTAZA",
-      "canton": "PASTAZA",
-      "title": "COMPONENTES, REPUESTOS (FUENTES DE PODER PARA PC), DISPOSITIVOS PERIFÉRICOS Y ACCESORIOS INFORMÁTICOS",
-      "status": "En Curso",
-      "publishedAt": "2026-12-28T16:17:00-05:00",
-      "deadlineAt": "2026-12-29T16:20:00-05:00",
-      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=jFsSy2_HeZqOH3uZpqlQnGA_-45195O1kcwVZcWXBu0,&op=0",
-      "priorityTier": "P1_STAR",
-      "categoryCode": "PARTES_Y_PIEZAS",
-      "categoryLabel": "★ PARTES, PIEZAS Y REPUESTOS",
-      "categoryBadgeColor": "#B45309",
-      "isHighlightedStar": true,
-      "hoursRemaining": 7,
-      "urgencyLevel": "URGENTE_HOY",
-      "estimatedTicketUsd": 23.34,
-      "winScoreTotal": 88,
-      "commercialStrategyNote": "ESTUDIO DE MERCADO (NCO): Cotizar con margen institucional saludable (+15%) para proteger el presupuesto referencial de la futura Subasta Inversa (SIE) y activar seguimiento.",
-      "warnings": [],
-      "items": [
-        {
-          "cpc": "4529000132",
-          "description": "Fuentes de poder para PC, componentes, repuestos, periféricos y accesorios informáticos",
-          "unit": "Unidad",
-          "quantity": 1
-        }
-      ],
-      "attachments": [
-        {
-          "title": "ESPECIFICACIONES",
-          "fileType": "TDR_PDF",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=WtPCWE_eEiQSnEVBWadn4-EwoH2168HwENmY4TUbS7M,&idPath=umlr1St62pU7hyVoabq9kUGeFtRf6FHqoEzUCGYc0t8,"
-        },
-        {
-          "title": "MODELO Y ANEXO I Y II",
-          "fileType": "PROFORMA_FORM",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=hOJGKsx13s9CnNl1aXbop1v-iB69ozlIkuX8sUDV6xA,&idPath=Pe_6lT9Tb9EdaqrXYOjNAUB33T9orK7nuYFe7SS9pDY,"
-        },
-        {
-          "title": "INFORME DE NECESIDAD",
-          "fileType": "ANEXO",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=FtBL_DJB9MsyY4vBxEGCRCh9kyI11IQieMulOWpnWlc,&idPath=sKYlbDYFJ0UJwAlfZOm5WUzvuKn1an3F_bQCHS_ekoE,"
-        }
-      ],
-      "suggestedProducts": [
-        {
-          "sku": "PSU0013",
-          "name": "FUENTE DE PODER ATX QUASAD XS-850 - 500W - NO MODULAR - VENTILADOR 80MM - ENTRADA AC 115V - BLACK",
-          "listPrice": 23.34,
-          "standardCost": 17.96,
-          "qtyAvailable": 10,
-          "requestedQty": 1,
-          "stockCoveragePct": 100
-        }
-      ]
-    },
-    {
-      "code": "NIC-2160000480001-2026-00071",
-      "processType": "NIC",
-      "entityName": "GOBIERNO AUTONOMO DESCENTRALIZADO MUNICIPAL DE CASCALES",
-      "entityRuc": "2160000480001",
-      "province": "SUCUMBIOS",
-      "canton": "CASCALES",
-      "title": "ADQUISICIÓN DE COMPUTADORAS DE ESCRITORIO GAMA ALTA Y COMPONENTES TECNOLÓGICOS PARA PERSONAL TÉCNICO DEL GADMC",
-      "status": "En Curso",
-      "publishedAt": "2026-12-28T17:00:00-05:00",
-      "deadlineAt": "2026-12-29T17:05:00-05:00",
-      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=E2gv-Ln5GttmSQUcmq82p5g-z5nJpduJ-YQWOaZxWRs,&op=0",
-      "priorityTier": "P1_STAR",
-      "categoryCode": "DESKTOP",
-      "categoryLabel": "★ COMPUTADORAS DESKTOP & WORKSTATIONS",
-      "categoryBadgeColor": "#1D4ED8",
-      "isHighlightedStar": true,
-      "hoursRemaining": 7.7,
-      "urgencyLevel": "URGENTE_HOY",
-      "estimatedTicketUsd": 292.5,
-      "winScoreTotal": 88,
-      "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
-      "warnings": [],
-      "items": [
-        {
-          "cpc": "4523000391",
-          "description": "Computadoras de escritorio gama alta y componentes tecnológicos personal técnico",
-          "unit": "Global",
-          "quantity": 1
-        }
-      ],
-      "attachments": [
-        {
-          "title": "ESPECIFICACIONES TECNICAS",
-          "fileType": "TDR_PDF",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=YBdIUCHECkhKhBlwYXCFEsiH7zF10uNrhDtcXcx3rQg,&idPath=02lfwa1atfsdyn_mhUQCAdhFMzSSr_31NsQ6jI7zGHY,"
-        },
-        {
-          "title": "PARAMETROS PARA LAS PROFORMAS",
-          "fileType": "PROFORMA_FORM",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=puCULi8duH4GWhdAHXWFKR44Ub2oRrJq2QgVPv3Gv9Y,&idPath=I7Of-JRQqVvUw4McjAYZUAGmFxQFArnXiUnVkaihG8M,"
-        },
-        {
-          "title": "INFORME DE LA NECESIDAD",
-          "fileType": "ANEXO",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=sHd1rxZdZsU8obrzVjXZ5Uamp_mlTMgBWAs-_d_eQTI,&idPath=Hk9POHrk17g3fAM7Xze7d06yqn3YCsnAtBELxncLen8,"
-        }
-      ],
-      "suggestedProducts": [
-        {
-          "sku": "SRV0058",
-          "name": "SERVIDOR NAS UGREEN NASYNC DH2300 - 2 BAHIAS SATA (2.5\"/3.5\" HASTA 64TB) - CPU ROCKCHIP RK3576 8-CORE - 4GB LPDDR4X - 32GB EMMC - LAN 1GBE / HDMI 4K 60HZ / USB-C / 2X USB 3.2 - NFC - SIN DISCOS - SPACE GRAY",
-          "listPrice": 292.5,
-          "standardCost": 225,
-          "qtyAvailable": 1,
-          "requestedQty": 1,
-          "stockCoveragePct": 100
+          "stockCoveragePct": 0
         }
       ]
     },
@@ -741,53 +240,57 @@
       "entityRuc": "0660000360001",
       "province": "CHIMBORAZO",
       "canton": "RIOBAMBA",
-      "title": "ADQUISICIÓN DE TRES EQUIPOS INFORMÁTICOS PORTÁTILES (LAPTOPS) PARA TRABAJO EN TERRITORIO Y EMERGENCIAS",
+      "deliveryAddress": "Bodega General GAD Riobamba, Av. 9 de Octubre y Av. La Prensa",
+      "title": "ADQUISICIÓN DE 3 LAPTOPS EMPRESARIALES 14\" WUXGA 500 NITS (NPU ≥18.000 PASSMARK, 32GB LPDDR5X, 1TB NVMe, ≤1.30KG, MIL-STD-810H, WIN 11 PRO, 3 AÑOS GARANTÍA)",
       "status": "En Curso",
       "publishedAt": "2026-12-28T16:01:00-05:00",
       "deadlineAt": "2026-12-29T16:02:00-05:00",
-      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=PIEHeILEUOBNIz3Gf3AeU4u9frmxEstUddKjQkqchkk,&op=0",
+      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=r0yx9rSaKdIX1tIcLl9bOwsyYCMw2-h8LIcvGSw9jdo,&op=0",
+      "paymentTerms": "100% contra entrega",
+      "deliveryDays": 20,
       "priorityTier": "P1_STAR",
       "categoryCode": "LAPTOPS",
       "categoryLabel": "★ LAPTOPS / PORTÁTILES",
       "categoryBadgeColor": "#7C3AED",
       "isHighlightedStar": true,
-      "hoursRemaining": 6.7,
+      "hoursRemaining": 4.3,
       "urgencyLevel": "URGENTE_HOY",
-      "estimatedTicketUsd": 3506.1,
+      "estimatedTicketUsd": 7290,
       "winScoreTotal": 79,
       "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
+      "tdrNotes": "TDR PDF leído (7 págs): Especificaciones MUY estrictas (tipo ThinkPad X1 Carbon Gen 12/13 o T14s): 14\" 16:10 500 nits, 32GB LPDDR5X, 1TB NVMe, CPU con NPU ≥18.000 CPU Mark / ≥3.700 Single Thread, ≤1.30 kg, MIL-STD-810H verificable, 2x Thunderbolt 4, HDMI, Wi-Fi 6E, Win 11 Pro y 3 años garantía + carta vigencia tecnológica.",
       "warnings": [],
       "items": [
         {
           "cpc": "4522000121",
-          "description": "Computadores portátiles para trabajo en territorio y atención de emergencias",
+          "description": "Computador portátil empresarial 14\" WUXGA 500 nits, NPU ≥18.000 CPU Mark, 32GB LPDDR5X, 1TB NVMe, ≤1.30kg, MIL-STD-810H, Win 11 Pro, 3 años garantía",
           "unit": "Unidad",
           "quantity": 3
         }
       ],
       "attachments": [
         {
-          "title": "ESPECIFICACIONES TECNICAS",
+          "title": "ESPECIFICACIONES TECNICAS (7 págs)",
           "fileType": "TDR_PDF",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=pXBRXIPvAqM4tevXg15reN1bftZv2QhCGAe6bz3EGmk,&idPath=bLGS8ymCP9ofbzfBGwWeYrclJ6orNj4MM-y_0obfTeg,"
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=rYJYo2xf_iAxLhruwDSWzNCECc-CeZNhZxlKfUa_Jew,&idPath=exl5rl7nPGqit-Lt3Vrl3XBKDCiZkeOGYAhKHqUdkcg,"
         },
         {
           "title": "REQUISITOS Y MODELO ORDEN DE COMPRA",
           "fileType": "PROFORMA_FORM",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=sqyVTwYk_amgDqb71e8Q_cEIq2_OmFzd257G3t4JxrA,&idPath=Kt6gLHLumX7EFj7p9s2xNTGUn9P-aPyUwhYU0PSQvws,"
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=x7x46Q_1kWuJMWtpAD1OEBWvpPwl8ch1xewsOO0wEfg,&idPath=YsXfUkrF15tn71_7TaYYX4TOda4DJshfDiecJybCs34,"
         },
         {
           "title": "INFORME DE NECESIDAD",
           "fileType": "ANEXO",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=7GFZ3rdLt18yjGwK1lvDOJBXIPwmZ79F9GXwAbvs72Q,&idPath=hw-zTmPOo1xUMSK3Xy4RSYdQ3ocTrkcnBcmMZVBfQ3c,"
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=FvekSy7PBUFt5VjzeQVaxoASqVxoME78jx5kCD4sNGg,&idPath=upFy8kWDh7TYhwcArGOFCYXJ32K3-iPDmv929FL5Ws0,"
         }
       ],
       "suggestedProducts": [
         {
-          "sku": "LAP0039",
-          "name": "LAPTOP ASUS TUF GAMING F16 FX607VJR-TU301 - INTEL CORE 5 205H - 8GB DDR5 - 512GB SSD NVME - NVIDIA RTX 3050 6GB GDDR6 - 16\" FHD+ 1920X1200 IPS 144HZ - TECLADO ES RGB - FREEDOS / WINDOWS 11 - MECHA GRAY",
-          "listPrice": 1168.7,
-          "standardCost": 899,
+          "sku": "LAP0040",
+          "name": "LENOVO THINKPAD L16 GEN 2 - CORE ULTRA 7 255U - 32GB DDR5 - 1TB SSD - WIN 11 PRO — [⚠️ ALERTA TDR: LAP0040 es 16\" (>1.30kg) y LAP0029 es 14\" pero 16GB; cotizar bajo pedido ThinkPad X1 Carbon / T14s 14\" 32GB 500 nits para NO ser descalificado]",
+          "listPrice": 2430,
+          "standardCost": 1900,
           "qtyAvailable": 2,
           "requestedQty": 3,
           "stockCoveragePct": 67
@@ -795,229 +298,673 @@
       ]
     },
     {
-      "code": "NIC-1768164300001-2026-00164",
-      "processType": "NIC",
-      "entityName": "EMPRESA PUBLICA FLOTA PETROLERA ECUATORIANA (EP FLOPEC)",
-      "entityRuc": "1768164300001",
-      "province": "ESMERALDAS",
-      "canton": "ESMERALDAS",
-      "title": "ADQUISICIÓN DE ESCÁNER DOCUMENTAL DE ALTO RENDIMIENTO FORMATO A3",
+      "code": "NC-1660000170001-2026-00418",
+      "processType": "NCO",
+      "entityName": "GOBIERNO AUTONOMO DESCENTRALIZADO PROVINCIAL DE PASTAZA",
+      "entityRuc": "1660000170001",
+      "province": "PASTAZA",
+      "canton": "PASTAZA",
+      "title": "ADQUISICIÓN DE 29 ÍTEMS DE COMPONENTES Y REPUESTOS (15x PSU 750W BRONZE, 9x PSU 850W GOLD, 14x SSD EXTERNOS/INTERNOS, 1x HDD CCTV 6TB, 2x MONITORES QHD/4K, 42x MOUSE, 20x TECLADOS, BATERÍAS LAPTOP/DRON)",
       "status": "En Curso",
-      "publishedAt": "2026-12-23T11:15:00-05:00",
-      "deadlineAt": "2026-12-30T12:00:00-05:00",
-      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=L4XrJiY2IS_yQmGpmrBAQXzEqxGm2Odc1-BA7w9SvHM,&op=0",
-      "priorityTier": "TIER_2",
-      "categoryCode": "IMPRESION_POS",
-      "categoryLabel": "IMPRESIÓN, ESCÁNERES, POS Y TÓNERS",
-      "categoryBadgeColor": "#475569",
-      "isHighlightedStar": false,
-      "hoursRemaining": 26.6,
-      "urgencyLevel": "PROXIMO_48H",
-      "estimatedTicketUsd": 11.4,
-      "winScoreTotal": 90,
-      "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
+      "publishedAt": "2026-12-28T16:17:00-05:00",
+      "deadlineAt": "2026-12-29T16:20:00-05:00",
+      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=7fFeZSRFvPvMd5zVXCu8MEGFrjZufFCxzvhTbVfm67s,&op=0",
+      "paymentTerms": "100% contra entrega total en Hangares GAD Pastaza (Puyo)",
+      "deliveryDays": 20,
+      "priorityTier": "P1_STAR",
+      "categoryCode": "ALMACENAMIENTO",
+      "categoryLabel": "★ ALMACENAMIENTO (DISCOS / SSD)",
+      "categoryBadgeColor": "#059669",
+      "isHighlightedStar": true,
+      "hoursRemaining": 4.6,
+      "urgencyLevel": "URGENTE_HOY",
+      "estimatedTicketUsd": 3322.05,
+      "winScoreTotal": 79,
+      "commercialStrategyNote": "ESTUDIO DE MERCADO (NCO): Cotizar con margen institucional saludable (+15%) para proteger el presupuesto referencial de la futura Subasta Inversa (SIE) y activar seguimiento.",
+      "tdrNotes": "TDR PDF leído (21 págs): Ínfima Cuantía (IC-GADPPZ-146-2026), SOLO SUMINISTRO sin instalación, plazo 20 días, 100% contra entrega. Exige matriz de cumplimiento + fichas técnicas + 36 meses garantía en monitores (12 meses resto). Incluye 3 baterías originales DJI Mavic Air 2 y 11 baterías laptop Dell/HP/Lenovo.",
       "warnings": [],
       "items": [
         {
-          "cpc": "452200019",
-          "description": "Escáner documental de alto rendimiento formato A3 según TDR",
+          "cpc": "4529000132",
+          "description": "Fuente de poder 750W 80 Plus Bronze ATX estándar",
+          "unit": "Unidad",
+          "quantity": 15
+        },
+        {
+          "cpc": "4529000132",
+          "description": "Fuente de poder 850W 80 Plus Gold ATX estándar",
+          "unit": "Unidad",
+          "quantity": 9
+        },
+        {
+          "cpc": "452900019",
+          "description": "Disco SSD Externo 500GB (1x), 1TB (4x) y 2TB (2x) USB 3.2 ≥500MB/s",
+          "unit": "Unidad",
+          "quantity": 7
+        },
+        {
+          "cpc": "452900019",
+          "description": "Disco SSD Interno 500GB SATA 2.5\" (5x), 1TB SATA (1x) y 1TB M.2 NVMe (1x)",
+          "unit": "Unidad",
+          "quantity": 7
+        },
+        {
+          "cpc": "452900019",
+          "description": "Disco Duro Videovigilancia 6TB 3.5\" SATA 24/7 DVR/NVR",
+          "unit": "Unidad",
+          "quantity": 1
+        },
+        {
+          "cpc": "4529000110",
+          "description": "Memoria RAM DDR4 8GB 3200MHz UDIMM",
+          "unit": "Unidad",
+          "quantity": 1
+        },
+        {
+          "cpc": "452900015",
+          "description": "Monitor QHD 24\" IPS (1x) + Monitor UHD 4K 27\" IPS HDR400 95% DCI-P3 (1x) [36m garantía]",
+          "unit": "Unidad",
+          "quantity": 2
+        },
+        {
+          "cpc": "452900012",
+          "description": "Mouse USB óptico 1000DPI (42x) + Teclado USB Español (20x) + Webcam FHD + Hub + Soporte + Combo",
+          "unit": "Unidad",
+          "quantity": 66
+        },
+        {
+          "cpc": "464200011",
+          "description": "Repuestos específicos: 1x Cargador Dell 65W, 3x Batería DJI Mavic Air 2, 11x Baterías Dell/HP/Lenovo, 2x Pantalla 15.6\" Touch HP, 3x Teclados internos Dell",
+          "unit": "Unidad",
+          "quantity": 20
+        }
+      ],
+      "attachments": [
+        {
+          "title": "ESPECIFICACIONES TECNICAS (21 págs)",
+          "fileType": "TDR_PDF",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=GgYpziuoD61pmOmuJlFnWAEzQCPfKIXwFUK6496nsM4,&idPath=WnzNAkn4j8SaMsVjLEYQmuY_5-g5YP8u7OGr6_QX4lc,"
+        },
+        {
+          "title": "MODELO Y ANEXO I Y II",
+          "fileType": "PROFORMA_FORM",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=2oC-fD92w7lxl0bNH5PlrdRyjhRufmKXMzFTqQl_kaM,&idPath=MtNxhF1c_jcFflORLApwSh1h1hy6BCGwGW3cgEm8Gyw,"
+        },
+        {
+          "title": "INFORME DE NECESIDAD",
+          "fileType": "ANEXO",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=QEe4hAUrc6J4suZxHdAoTuvEu7K6g9LqWJzzGZhV2t0,&idPath=dRWFJld_43JRSSHhLu-LXR60rP2K5RXxLRzF3u-HwIk,"
+        }
+      ],
+      "suggestedProducts": [
+        {
+          "sku": "PSU0007",
+          "name": "COUGAR GEX PRO 750W 80 PLUS GOLD FULL MODULAR ATX 3.1 — [✅ Supera Bronze (es 80+ Gold; 5 en stock + PSU0266 Corsair CX750 $75.70)]",
+          "listPrice": 105.95,
+          "standardCost": 81.5,
+          "qtyAvailable": 5,
+          "requestedQty": 15,
+          "stockCoveragePct": 33
+        },
+        {
+          "sku": "PSU0001",
+          "name": "THERMALTAKE TOUGHPOWER GT 850W 80 PLUS GOLD FULL MODULAR — [✅ Cumple 100% (1 en stock + 2x MON0031 Antec Mega850 Gold costo $84.99)]",
+          "listPrice": 131,
+          "standardCost": 100.74,
+          "qtyAvailable": 1,
+          "requestedQty": 9,
+          "stockCoveragePct": 11
+        },
+        {
+          "sku": "RAM0074",
+          "name": "RAM HIKSEMI 8GB 3200MHz DDR4 UDIMM — [✅ Cumple 100% TDR (2 uds en stock + RAM0006 Corsair LPX 8GB $90)]",
+          "listPrice": 87.3,
+          "standardCost": 67.13,
+          "qtyAvailable": 2,
+          "requestedQty": 1,
+          "stockCoveragePct": 100
+        },
+        {
+          "sku": "SSD0065",
+          "name": "SSD ACER SA100 480GB 2.5\" SATA III 6Gb/s — [⚠️ TDR pide mín. 500GB (verificar si aceptan 480GB o cotizar 500GB/512GB exacto)]",
+          "listPrice": 93.3,
+          "standardCost": 71.8,
+          "qtyAvailable": 2,
+          "requestedQty": 5,
+          "stockCoveragePct": 40
+        }
+      ]
+    },
+    {
+      "code": "NIC-2160000480001-2026-00071",
+      "processType": "NIC",
+      "entityName": "GOBIERNO AUTONOMO DESCENTRALIZADO MUNICIPAL DE CASCALES",
+      "entityRuc": "2160000480001",
+      "province": "SUCUMBIOS",
+      "canton": "CASCALES",
+      "title": "ADQUISICIÓN DE 9 ÍTEMS DE COMPONENTES WORKSTATION CAD/3D (3x CORE i7-14700, 3x RTX 5060 Ti 8GB GDDR7, 3x B760M WiFi 6E, 6x SSD NVMe 1TB 7000MB/s, 6x RAM 16GB DDR4 CL16, 3x PSU 1000W GOLD, 3x AIO 240mm, 3x CASE ATX, 1x H110 LGA1151)",
+      "status": "En Curso",
+      "publishedAt": "2026-12-28T17:00:00-05:00",
+      "deadlineAt": "2026-12-29T17:05:00-05:00",
+      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=32pXotSCOkpDV2yTsJG8UNCqgC_Am9v12WwIXpgyowE,&op=0",
+      "priorityTier": "P1_STAR",
+      "categoryCode": "PARTES_Y_PIEZAS",
+      "categoryLabel": "★ PARTES, PIEZAS Y REPUESTOS",
+      "categoryBadgeColor": "#B45309",
+      "isHighlightedStar": true,
+      "hoursRemaining": 5.4,
+      "urgencyLevel": "URGENTE_HOY",
+      "estimatedTicketUsd": 5970.3,
+      "winScoreTotal": 79,
+      "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
+      "tdrNotes": "TDR PDF leído (13 págs): Exige desglose individual de los 9 ítems con CPC, marca/modelo, fichas técnicas y garantía mín. 12 meses (3 años CPU). Ítem 5 exige GPU 4.608 núcleos / 8GB GDDR7 / 3x DP 2.1b + HDMI 2.1b (= RTX 5060 Ti 8GB GDDR7). Ítem 4 exige mATX B760 DDR4 con Wi-Fi 6E y 2.5GbE LAN.",
+      "warnings": [],
+      "items": [
+        {
+          "cpc": "4529000111",
+          "description": "Procesador 14ª Gen LGA 1700, mín. 20 núcleos (8P+12E) / 28 hilos, 5.4 GHz, 33MB L3, gráficos integrados (Core i7-14700)",
+          "unit": "Unidad",
+          "quantity": 3
+        },
+        {
+          "cpc": "4523000115",
+          "description": "Enfriamiento Líquido AIO 240mm Negro ARGB, 2x fan 120mm PWM ≥72.8 CFM, LGA 1700",
+          "unit": "Unidad",
+          "quantity": 3
+        },
+        {
+          "cpc": "452700029",
+          "description": "Disco Sólido SSD M.2 2280 PCIe 4.0 x4 NVMe 1TB, 3D TLC con DRAM, ≥7000/6000 MB/s, ≥1000 TBW",
+          "unit": "Unidad",
+          "quantity": 6
+        },
+        {
+          "cpc": "452900017",
+          "description": "Mainboard mATX LGA 1700 Chipset B760, 4x DIMM DDR4, 2x M.2, Wi-Fi 6E + BT 5.3 + 2.5GbE LAN",
+          "unit": "Unidad",
+          "quantity": 3
+        },
+        {
+          "cpc": "452900016",
+          "description": "Tarjeta de Video 8GB GDDR7 PCIe 5.0, ≥4608 CUDA cores, 28 Gbps, 3x DP 2.1b + HDMI 2.1b, Triple Fan Blanca (RTX 5060 Ti 8GB)",
+          "unit": "Unidad",
+          "quantity": 3
+        },
+        {
+          "cpc": "4529000132",
+          "description": "Fuente de Poder 1000W 80 PLUS Gold Full Modular ATX 3.0 / PCIe 5.0 (12VHPWR 600W)",
+          "unit": "Unidad",
+          "quantity": 3
+        },
+        {
+          "cpc": "452300047",
+          "description": "Memoria RAM 16GB DDR4 3200MHz UDIMM CL16 con disipador negro (XMP 2.0)",
+          "unit": "Unidad",
+          "quantity": 6
+        },
+        {
+          "cpc": "624840012",
+          "description": "Case ATX Mid-Tower Mesh Airflow, vidrio templado, 3x fans 120mm PWM, USB-C frontal",
+          "unit": "Unidad",
+          "quantity": 3
+        },
+        {
+          "cpc": "452900017",
+          "description": "Mainboard mATX LGA 1151 Chipset H110 DDR4 (soporte 6ª gen), HDMI + VGA + M.2",
           "unit": "Unidad",
           "quantity": 1
         }
       ],
       "attachments": [
         {
-          "title": "TDR",
+          "title": "ESPECIFICACIONES TECNICAS (13 págs)",
           "fileType": "TDR_PDF",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=96_Z-lomz_p3ZNd-sFoBBYukmSYlJGDdjRIBoHzYIVE,&idPath=ozx-na7LrKSrzWs4pgw3ML1RHnKYCu7lioq5N4Jkom8,"
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=Sw2FyQ2dCM_DNriAMpOHfB4LHZdmBeX3cwIdZZcHnsk,&idPath=q9SmLjZo6ENbcjSu0MgEa1hKY9cKDj6EzDuPV3FzlMY,"
         },
         {
-          "title": "DATOS Y CONTRATO",
+          "title": "PARAMETROS PARA LAS PROFORMAS",
           "fileType": "PROFORMA_FORM",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=qX12eITFnYlrd7lv_lSXgMVt-NiQMqLF4Wa-Vz4FSOA,&idPath=Xw6G3mpKX8uakh_15lGJrV3BobDcHZAkUfFDMUixYn0,"
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=JCw9EigJBJAgBH4BEQvq7OWXwMurCOVV2zMMU-mOXWY,&idPath=BhHmGLXalId65gJJb-QBPAHOwoLlMivtNkDu78O2bm8,"
         },
         {
-          "title": "POLITICA ANTISOBORNO",
+          "title": "INFORME DE LA NECESIDAD",
           "fileType": "ANEXO",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=5piqOe4twXWn-tYdj19jH4YwNo6tzadwDdGJzbnpCGg,&idPath=uAFPmaBBEsDWx2EKLM3pNfR_zcbGbNNb8ErzOzptJIA,"
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=AzQNl-gAER7ychYjrt5pLkSCfulfiXxW7YYrxrQbvmk,&idPath=WwuCLV-shTF2HEczwNT9EW0R__9Xi53ZQKxnUBSaDv4,"
         }
       ],
       "suggestedProducts": [
         {
-          "sku": "SUM0030",
-          "name": "PASTA TERMICA DE ALTO RENDIMIENTO ASUS ROG STRIX RG-05 - JERINGA 3G - DENSIDAD 2.8 G/CM3 - GRAY (90RC01C0-B0AAY0)",
-          "listPrice": 11.4,
-          "standardCost": 8.75,
-          "qtyAvailable": 9,
+          "sku": "CPU0244",
+          "name": "PROCESADOR INTEL CORE i7-14700 - 33MB - LGA1700 — [✅ Cumple 100% TDR (2 en stock + CPU0021 i7-14700K 2 en stock)]",
+          "listPrice": 519,
+          "standardCost": 366.74,
+          "qtyAvailable": 2,
+          "requestedQty": 3,
+          "stockCoveragePct": 67
+        },
+        {
+          "sku": "COO0074",
+          "name": "WATER COOLER AORUS WATERFORCE X II 240 BLACK ARGB — [✅ Cumple 100% TDR (1 en stock + COO0380 ROG STRIX LC 240 1 en stock)]",
+          "listPrice": 247,
+          "standardCost": 190,
+          "qtyAvailable": 1,
+          "requestedQty": 3,
+          "stockCoveragePct": 33
+        },
+        {
+          "sku": "MBO0526",
+          "name": "MAINBOARD GIGABYTE B760M DS3H DDR4 LGA 1700 mATX — [⚠️ Verificar versión con Wi-Fi 6E integrado (TDR exige Wi-Fi 6E + 2.5GbE)]",
+          "listPrice": 149.4,
+          "standardCost": 127.68,
+          "qtyAvailable": 5,
+          "requestedQty": 3,
+          "stockCoveragePct": 100
+        },
+        {
+          "sku": "VID0056",
+          "name": "GIGABYTE GEFORCE RTX 5060TI EAGLE OC 8G GDDR7 PCIe 5.0 — [✅ Cumple 4608 cores / 8GB GDDR7 / DP 2.1b (1 en stock + 2x VID0075 16GB; TDR menciona acabado blanco)]",
+          "listPrice": 625,
+          "standardCost": 480.75,
+          "qtyAvailable": 1,
+          "requestedQty": 3,
+          "stockCoveragePct": 33
+        },
+        {
+          "sku": "RAM0023",
+          "name": "RAM XPG SPECTRIX D35 16GB DDR4 3200MHz CL16 — [✅ Cumple 100% especificaciones (22 uds en stock GYE; validar color negro si aplica)]",
+          "listPrice": 174.8,
+          "standardCost": 134.49,
+          "qtyAvailable": 22,
+          "requestedQty": 6,
+          "stockCoveragePct": 100
+        },
+        {
+          "sku": "CAS0054",
+          "name": "CASE ANTEC P30 ARGB MID TOWER ATX TEMPERED GLASS 4 FANS — [✅ Cumple ATX Airflow + Vidrio Templado (7 uds en stock; verificar USB-C frontal)]",
+          "listPrice": 67.1,
+          "standardCost": 51.55,
+          "qtyAvailable": 7,
+          "requestedQty": 3,
+          "stockCoveragePct": 100
+        },
+        {
+          "sku": "MBO0517",
+          "name": "MAINBOARD ARKTEK AH-H110M EG mATX LGA1151 DDR4 HDMI/VGA — [✅ Cumple 100% TDR (1 en stock; PVP ajustado sobre costo $82.50)]",
+          "listPrice": 99,
+          "standardCost": 82.5,
+          "qtyAvailable": 1,
           "requestedQty": 1,
           "stockCoveragePct": 100
         }
       ]
     },
     {
-      "code": "NC-1960139890001-2026-00004",
-      "processType": "NCO",
-      "entityName": "GOBIERNO AUTONOMO DESCENTRALIZADO MUNICIPAL DE PAQUISHA",
-      "entityRuc": "1960139890001",
-      "province": "ZAMORA CHINCHIPE",
-      "canton": "PAQUISHA",
-      "title": "ADQUISICIÓN DE EQUIPOS TECNOLÓGICOS NO CATALOGADOS (7 ALL-IN-ONE, 5 COMPUTADORES I5, 2 WORKSTATIONS, 29 UPS, IMPRESORAS Y ESCÁNERES)",
+      "code": "NIC-0968599020001-2026-00461",
+      "processType": "NIC",
+      "entityName": "EMPRESA ELÉCTRICA PÚBLICA ESTRATÉGICA CORPORACIÓN NACIONAL DE ELECTRICIDAD CNEL EP",
+      "entityRuc": "0968599020001",
+      "province": "GUAYAS",
+      "canton": "MILAGRO",
+      "title": "MLG ADQUISICIÓN DE 63 ÍTEMS DE PARTES, REPUESTOS, SUMINISTROS Y PIEZAS DE COMPUTACIÓN PARA CNEL EP MILAGRO",
       "status": "En Curso",
-      "publishedAt": "2026-05-18T13:33:00-05:00",
-      "deadlineAt": "2027-05-20T08:00:00-05:00",
-      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=bgUtQnh_lK4qQM5Kb3K05IcnmWevH-YENMwGmxOxDA8,&op=0",
+      "publishedAt": "2026-12-28T19:05:00-05:00",
+      "deadlineAt": "2026-12-30T10:00:00-05:00",
+      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=BOiMh2EgIDqOIa8ZOk_fAwK2TJ_-iQByBL8U-qD-LV0,&op=0",
+      "priorityTier": "P1_STAR",
+      "categoryCode": "PARTES_Y_PIEZAS",
+      "categoryLabel": "★ PARTES, PIEZAS Y REPUESTOS",
+      "categoryBadgeColor": "#B45309",
+      "isHighlightedStar": true,
+      "hoursRemaining": 22.3,
+      "urgencyLevel": "URGENTE_HOY",
+      "estimatedTicketUsd": 655,
+      "winScoreTotal": 79,
+      "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
+      "tdrNotes": "63 ítems en Milagro (Guayas). Alto volumen en fuentes ATX 850W (5x), combos teclado/mouse (30x), coolers laptop (20x), patch cords Cat 6A (100x), bobinas UTP Cat 6/6A, switches 8p, cargadores HP ProBook 440 G10, enclosures M.2, docks SATA y fibra OM3.",
+      "warnings": [],
+      "items": [
+        {
+          "cpc": "452900031",
+          "description": "FUENTE DE PODER ATX 850W SATA/IDE 20+4 PINES",
+          "unit": "Unidad",
+          "quantity": 5
+        },
+        {
+          "cpc": "452900031",
+          "description": "COMBO TECLADO Y MOUSE EN ESPAÑOL USB",
+          "unit": "Unidad",
+          "quantity": 30
+        },
+        {
+          "cpc": "452900031",
+          "description": "COOLER PARA LAPTOP SIN LUZ LED",
+          "unit": "Unidad",
+          "quantity": 20
+        },
+        {
+          "cpc": "452900031",
+          "description": "MOUSE ERGONÓMICO USB 1000DPI",
+          "unit": "Unidad",
+          "quantity": 10
+        },
+        {
+          "cpc": "452900031",
+          "description": "ADAPTADOR USB 3.0 A RJ45 GIGABIT",
+          "unit": "Unidad",
+          "quantity": 4
+        },
+        {
+          "cpc": "452900031",
+          "description": "SWITCH 8 PUERTOS 10/100/1000 MBPS",
+          "unit": "Unidad",
+          "quantity": 2
+        },
+        {
+          "cpc": "452900031",
+          "description": "CARGADOR PARA LAPTOP HP PROBOOK 440G10 (2x) + CARGADOR UNIVERSAL (2x)",
+          "unit": "Unidad",
+          "quantity": 4
+        },
+        {
+          "cpc": "452900031",
+          "description": "PATCH CORDS CAT 6A 3FT/7FT CERTIFICADOS Y BLINDADOS (100x) + BOBINAS UTP CAT 6/6A (3x)",
+          "unit": "Unidad",
+          "quantity": 103
+        },
+        {
+          "cpc": "452900031",
+          "description": "CASE ENCLOSURE DISCO M.2 USB 3.0 (2x) + DOCK SATA DUAL BAY (2x) + HUB USB-C HDMI/RJ45 (4x)",
+          "unit": "Unidad",
+          "quantity": 8
+        },
+        {
+          "cpc": "452900031",
+          "description": "RESTO DE 50+ ÍTEMS DE HERRAMIENTAS, LIMPIEZA, FIBRA OM3 Y CONVERSORES (VER ANEXO)",
+          "unit": "Global",
+          "quantity": 1
+        }
+      ],
+      "attachments": [
+        {
+          "title": "ESPECIFICACIONES TECNICAS Y ANEXOS (63 ítems)",
+          "fileType": "TDR_PDF",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=qTctxRUruaXgK31kFtwtzjwgr9AvmZkNzuaLQSSTZgQ,&idPath=ZHu4lRlvcS1jLRkOI9EuC1iJFEwNnbfDv3OIZzxHMRQ,"
+        },
+        {
+          "title": "ORDEN DE COMPRA MODELO",
+          "fileType": "PROFORMA_FORM",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=kM_KhSaTV2B9LKbXS3pZ5ekRKeuKqzjyOwG53FjYSWI,&idPath=e05_lekD3FTpbOG7CLOh-Tu0fhQ19F06hAyYIHd7nHE,"
+        },
+        {
+          "title": "INFORME DE NECESIDAD",
+          "fileType": "ANEXO",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=IQEMb0qNJ3sVoDdGeuKqdeyw6Tq-kWCGq3lNLT44_HM,&idPath=Ykkj6wtDE1UKR98XKPXd4j_ES1DSGvFxsisl-qQa9cw,"
+        }
+      ],
+      "suggestedProducts": [
+        {
+          "sku": "PSU0001",
+          "name": "THERMALTAKE TOUGHPOWER GT 850W 80 PLUS GOLD — [✅ Alternativa económica en stock: PSU0247 Vantec Slim 850W (7 uds, costo $12.85, PVP $15.60)]",
+          "listPrice": 131,
+          "standardCost": 100.74,
+          "qtyAvailable": 1,
+          "requestedQty": 5,
+          "stockCoveragePct": 20
+        }
+      ]
+    },
+    {
+      "code": "NIC-1768164300001-2026-00169",
+      "processType": "NIC",
+      "entityName": "EMPRESA PUBLICA FLOTA PETROLERA ECUATORIANA (EP FLOPEC)",
+      "entityRuc": "1768164300001",
+      "province": "ESMERALDAS",
+      "canton": "ESMERALDAS",
+      "title": "ADQUISICIÓN DE 32 ÍTEMS DE SUMINISTROS Y REPUESTOS DE IMPRESIÓN (TINTAS EPSON WF-6590, TÓNERS/FUSORES/BANDAS HP Y LEXMARK)",
+      "status": "En Curso",
+      "publishedAt": "2026-12-28T16:55:00-05:00",
+      "deadlineAt": "2026-12-30T18:45:00-05:00",
+      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=3tTPGz01RWmf9OyBcewLU6TBfUvAwRAfBdsVG22iy-0,&op=0",
       "priorityTier": "TIER_2",
       "categoryCode": "IMPRESION_POS",
       "categoryLabel": "IMPRESIÓN, ESCÁNERES, POS Y TÓNERS",
       "categoryBadgeColor": "#475569",
       "isHighlightedStar": false,
-      "hoursRemaining": 3406.6,
-      "urgencyLevel": "HOLGADO",
-      "estimatedTicketUsd": 5113.4,
+      "hoursRemaining": 31,
+      "urgencyLevel": "PROXIMO_48H",
+      "estimatedTicketUsd": 8053.6,
       "winScoreTotal": 90,
-      "commercialStrategyNote": "ESTUDIO DE MERCADO (NCO): Cotizar con margen institucional saludable (+15%) para proteger el presupuesto referencial de la futura Subasta Inversa (SIE) y activar seguimiento.",
+      "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
+      "tdrNotes": "Lote grande de suministros y kits de mantenimiento (fusores, bandas de transferencia, fotoconductores) para HP M630/M577/4303/M277dw/5700dn/CP1525/M177pw, Lexmark MX710 y Epson WF-6590.",
       "warnings": [],
       "items": [
         {
-          "cpc": "451600321",
-          "description": "Fotocopiadora multifunción color y B/N",
-          "unit": "Unidad",
-          "quantity": 2
-        },
-        {
-          "cpc": "451600321",
-          "description": "Impresora multifunción color y B/N",
+          "cpc": "38912013912",
+          "description": "Tintas Epson WF-6590 (Negro, Amarillo, Azul, Magenta)",
           "unit": "Unidad",
           "quantity": 4
         },
         {
-          "cpc": "451600321",
-          "description": "Computador Todo en Uno Ultra",
+          "cpc": "38912013912",
+          "description": "Tóners HP LaserJet P1007 (6x), M177pw (8x) y CP1525 (8x)",
           "unit": "Unidad",
-          "quantity": 7
+          "quantity": 22
         },
         {
-          "cpc": "451600321",
-          "description": "Monitor 27 pulgadas",
+          "cpc": "38912013912",
+          "description": "Fusores HP (MFP 4303, M277dw, P1005, P1002W, M177pw, CP1525, 5700dn) y Lexmark MX710/MS810",
           "unit": "Unidad",
-          "quantity": 1
+          "quantity": 10
         },
         {
-          "cpc": "451600321",
-          "description": "Computador Alto Rendimiento i5",
+          "cpc": "38912013912",
+          "description": "Bandas de transferencia y fotoconductores HP M630/M577/4303/M277dw/5700dn y Lexmark MX710",
           "unit": "Unidad",
-          "quantity": 5
+          "quantity": 10
+        }
+      ],
+      "attachments": [
+        {
+          "title": "TDR (32 ítems exactos)",
+          "fileType": "TDR_PDF",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=ZMpsx0LItsimb1RX0vKoTA8DFyWyBJne1d2CK0QIC-8,&idPath=IJCp0v2tULrGlKXyXFZE7jKrMnLU7NS-JhXJ7YIt0fM,"
         },
         {
-          "cpc": "451600321",
-          "description": "Computador Workstation",
-          "unit": "Unidad",
-          "quantity": 2
+          "title": "DATOS Y CONTRATO",
+          "fileType": "PROFORMA_FORM",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=GXVPJP0GdHUij1gG7QaiFUsAk_ttOI0LbaA0qBTaoIE,&idPath=3XOsxxj9NxBvN7G0NgJK7m4EbYBoiYfpjo3K1JnpQIU,"
         },
         {
-          "cpc": "451600321",
-          "description": "UPS de respaldo",
+          "title": "POLITICA ANTISOBORNO",
+          "fileType": "ANEXO",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=d0mviOPjHBuhUmPYqvODU7e89u_XK_AcV3egD0PfCCA,&idPath=W66QCI3-XboBr2lG59Sf9IPI1804NtB4kXfteL3rNUM,"
+        }
+      ],
+      "suggestedProducts": [
+        {
+          "sku": "SUM0025",
+          "name": "Tinta Epson Black/Negro para M105 / M205 (T774120-A )",
+          "listPrice": 18.4,
+          "standardCost": 14.15,
+          "qtyAvailable": 5,
+          "requestedQty": 4,
+          "stockCoveragePct": 100
+        }
+      ]
+    },
+    {
+      "code": "NIC-0460000560001-2026-00245",
+      "processType": "NIC",
+      "entityName": "GOBIERNO AUTONOMO DESCENTRALIZADO DEL CANTON MIRA",
+      "entityRuc": "0460000560001",
+      "province": "CARCHI",
+      "canton": "MIRA",
+      "title": "ADQUISICIÓN DE TINTAS EPSON T05A (4 COLORES) Y CARTUCHOS PLOTTER HP 727 (130ML) Y HP 711",
+      "status": "En Curso",
+      "publishedAt": "2026-12-29T10:45:00-05:00",
+      "deadlineAt": "2026-12-30T11:00:00-05:00",
+      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=Id68N0JbxqKGRVh4BROkYbPfk8IJXGQph9nyDqPnxro,&op=0",
+      "priorityTier": "TIER_2",
+      "categoryCode": "IMPRESION_POS",
+      "categoryLabel": "IMPRESIÓN, ESCÁNERES, POS Y TÓNERS",
+      "categoryBadgeColor": "#475569",
+      "isHighlightedStar": false,
+      "hoursRemaining": 23.3,
+      "urgencyLevel": "URGENTE_HOY",
+      "estimatedTicketUsd": 944,
+      "winScoreTotal": 86,
+      "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
+      "tdrNotes": "Publicado hoy 10:45. 14 ítems exactos de tintas originales Epson serie T05A1-T05A4 y cartuchos HP 727 (6 colores 130ml) + HP 711 (4 colores).",
+      "warnings": [],
+      "items": [
+        {
+          "cpc": "3513000141",
+          "description": "Tintas Epson T05A1 Negro, T05A2 Cian, T05A3 Magenta, T05A4 Amarillo",
           "unit": "Unidad",
-          "quantity": 29
+          "quantity": 4
         },
         {
-          "cpc": "451600321",
-          "description": "Antena satelital mini para vehículo",
+          "cpc": "389120145",
+          "description": "Cartuchos Plotter HP 727 130ml (Grey, Photo Black, Black, Yellow, Magenta, Cian)",
           "unit": "Unidad",
-          "quantity": 1
+          "quantity": 6
         },
         {
-          "cpc": "451600321",
-          "description": "Escáner documental",
+          "cpc": "38912013307",
+          "description": "Cartuchos Plotter HP 711 (Black 80ml, Cian/Magenta/Amarillo 29ml)",
           "unit": "Unidad",
-          "quantity": 1
-        },
-        {
-          "cpc": "451600321",
-          "description": "Escáner avanzado",
-          "unit": "Unidad",
-          "quantity": 1
+          "quantity": 4
         }
       ],
       "attachments": [
         {
           "title": "ESPECIFICACIONES TECNICAS",
           "fileType": "TDR_PDF",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=aOKV2a97qnnNxhvBDFv8qtZ7HRMW8wSZVZYo6fXhiDg,&idPath=Lu95gqqoRwaExH8iBclIkAk7bSShQO1TdToDMwUruVc,"
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=CXZOR4e5Fo7PBy1AYmFQxZwulBtJo9HzSfH3aafOfYY,&idPath=s8rv7F0egBIbLbnBZrPSHAgx_nantcXeTkphFOV6gkk,"
+        },
+        {
+          "title": "ANEXO 1",
+          "fileType": "PROFORMA_FORM",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=7pQx9-gOYY6kyu-b9H5YIrPuJEDycNBfgu0VjRTGMRA,&idPath=bNFsSgNSWFjGBu5JqVvMwE5bZU0v1vAOPMVujPRFlhM,"
+        },
+        {
+          "title": "INFORME DE LA NECESIDAD",
+          "fileType": "ANEXO",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=eIXoXHtxDTTpUx5aghYtQSWY1Frv1DTZAw2n7fjXq0c,&idPath=6i8vqXtkuI0GmQ3zft45uwM0LJWTTbAM_oTz5R9_R-Q,"
         }
       ],
       "suggestedProducts": [
         {
-          "sku": "IMP0012",
-          "name": "MULTIFUNCIONAL EPSON ECOTANK L3352 - WIFI - USB - 33PPM - WHITE  (C11CL62303)",
-          "listPrice": 261.3,
-          "standardCost": 201,
-          "qtyAvailable": 1,
-          "requestedQty": 2,
-          "stockCoveragePct": 50
-        },
-        {
-          "sku": "IMP0012",
-          "name": "MULTIFUNCIONAL EPSON ECOTANK L3352 - WIFI - USB - 33PPM - WHITE  (C11CL62303)",
-          "listPrice": 261.3,
-          "standardCost": 201,
-          "qtyAvailable": 1,
+          "sku": "SUM0025",
+          "name": "Tinta Epson Black/Negro para M105 / M205 (T774120-A )",
+          "listPrice": 18.4,
+          "standardCost": 14.15,
+          "qtyAvailable": 5,
           "requestedQty": 4,
-          "stockCoveragePct": 25
-        },
-        {
-          "sku": "SUM0741",
-          "name": "TINTA EPSON CYAN T524220-AL PARA IMPRESORA ECO TANK FOR L15150/15160/L6580",
-          "listPrice": 13.4,
-          "standardCost": 12.09,
-          "qtyAvailable": 7,
-          "requestedQty": 7,
           "stockCoveragePct": 100
         },
         {
-          "sku": "ACC0259",
-          "name": "Brazo soporte para 2 monitores Klip Xtreme KPM-311 con base",
-          "listPrice": 39.9,
-          "standardCost": 30.29,
-          "qtyAvailable": 18,
-          "requestedQty": 1,
-          "stockCoveragePct": 100
+          "sku": "SUM0025",
+          "name": "Tinta Epson Black/Negro para M105 / M205 (T774120-A )",
+          "listPrice": 18.4,
+          "standardCost": 14.15,
+          "qtyAvailable": 5,
+          "requestedQty": 6,
+          "stockCoveragePct": 83
+        }
+      ]
+    },
+    {
+      "code": "NIC-0960001700001-2026-00102",
+      "processType": "NIC",
+      "entityName": "GOBIERNO MUNICIPAL DE SAN JACINTO DE YAGUACHI",
+      "entityRuc": "0960001700001",
+      "province": "GUAYAS",
+      "canton": "SAN JACINTO DE YAGUACHI",
+      "title": "SERVICIO DE MANTENIMIENTO DE UPS Y SUMINISTRO DE 50 BATERÍAS PARA UPS (41x 500VA, 8x 1000VA, 1x 1500VA) — GUAYAS",
+      "status": "En Curso",
+      "publishedAt": "2026-12-29T09:31:00-05:00",
+      "deadlineAt": "2026-12-30T09:32:00-05:00",
+      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=fkwoaRcvclopI8OcOtLhOiQwguR2iuNtaulVo8vgg6s,&op=0",
+      "priorityTier": "TIER_2",
+      "categoryCode": "ENERGIA_UPS",
+      "categoryLabel": "ENERGÍA, UPS Y RESPALDO",
+      "categoryBadgeColor": "#0F766E",
+      "isHighlightedStar": false,
+      "hoursRemaining": 21.8,
+      "urgencyLevel": "URGENTE_HOY",
+      "estimatedTicketUsd": 774.4,
+      "winScoreTotal": 80,
+      "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
+      "tdrNotes": "Publicado hoy 09:31 en Yaguachi (Guayas — a 35 min de Guayaquil). Tecnosmart tiene 52 baterías 12V 7.5Ah/9Ah en stock físico inmediato para cubrir el 100% del suministro de baterías.",
+      "warnings": [],
+      "items": [
+        {
+          "cpc": "841600111",
+          "description": "Suministro de Batería para UPS 500VA (12V 7Ah/7.5Ah)",
+          "unit": "Unidad",
+          "quantity": 41
         },
         {
-          "sku": "SUM0030",
-          "name": "PASTA TERMICA DE ALTO RENDIMIENTO ASUS ROG STRIX RG-05 - JERINGA 3G - DENSIDAD 2.8 G/CM3 - GRAY (90RC01C0-B0AAY0)",
-          "listPrice": 11.4,
-          "standardCost": 8.75,
-          "qtyAvailable": 9,
-          "requestedQty": 5,
-          "stockCoveragePct": 100
+          "cpc": "841600111",
+          "description": "Suministro de Batería para UPS 1000VA (12V 9Ah)",
+          "unit": "Unidad",
+          "quantity": 8
         },
         {
-          "sku": "LAP0039",
-          "name": "LAPTOP ASUS TUF GAMING F16 FX607VJR-TU301 - INTEL CORE 5 205H - 8GB DDR5 - 512GB SSD NVME - NVIDIA RTX 3050 6GB GDDR6 - 16\" FHD+ 1920X1200 IPS 144HZ - TECLADO ES RGB - FREEDOS / WINDOWS 11 - MECHA GRAY",
-          "listPrice": 1168.7,
-          "standardCost": 899,
-          "qtyAvailable": 2,
-          "requestedQty": 2,
-          "stockCoveragePct": 100
+          "cpc": "841600111",
+          "description": "Suministro de Batería para UPS 1500VA (12V 9Ah)",
+          "unit": "Unidad",
+          "quantity": 1
         },
+        {
+          "cpc": "841600111",
+          "description": "Mantenimiento Preventivo de UPS",
+          "unit": "Unidad",
+          "quantity": 95
+        },
+        {
+          "cpc": "841600111",
+          "description": "Mantenimiento Correctivo de UPS",
+          "unit": "Unidad",
+          "quantity": 50
+        }
+      ],
+      "attachments": [
+        {
+          "title": "ESPECIFICACIONES TECNICAS",
+          "fileType": "TDR_PDF",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=y65qI1qDAt0blMQIlEnRtBk7gqWjPdmLJ0gzYL_mDGk,&idPath=lJ6J33jYZmuC7n793DQ_cS7t4B0GFrCOsHzssfrt2Eg,"
+        },
+        {
+          "title": "FORMATO ORDEN DE COMPRA",
+          "fileType": "PROFORMA_FORM",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=fbJjVGyc3CBXFKMLxTn1iI5AOmOlX2ZAzFP-UJ86oHY,&idPath=WgEg0GWhxKXhLmO-OyCH1kJ7TxGz1OKdR_4YYuXZX7M,"
+        },
+        {
+          "title": "ANEXO DE INTEGRIDAD",
+          "fileType": "ANEXO",
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=U-UgfGhsGBMAezXfIyE7F2R2RhIP6crardHJIpYO8f0,&idPath=JbB4DVV264MRSr5rZ48HqKUZBMKOViM_FDrF5MWhFDU,"
+        }
+      ],
+      "suggestedProducts": [
         {
           "sku": "ELE0467",
-          "name": "BATERIA POWEST FL-1290 12V 9AH PARA UPS",
+          "name": "BATERIA POWEST FL-1290 12V 9AH PARA UPS — [✅ Stock inmediato en Guayaquil (28 uds disp.)]",
           "listPrice": 20.9,
           "standardCost": 15.62,
-          "qtyAvailable": 30,
-          "requestedQty": 29,
+          "qtyAvailable": 28,
+          "requestedQty": 9,
           "stockCoveragePct": 100
         },
         {
-          "sku": "SUM0545",
-          "name": "Cartuchos de datos HPE LTO-5 Ultrium RW - 3TB - 846 Metros - (C7975A)",
-          "listPrice": 31.4,
-          "standardCost": 24.17,
-          "qtyAvailable": 5,
-          "requestedQty": 1,
-          "stockCoveragePct": 100
+          "sku": "ELE0466",
+          "name": "BATERIA POWEST FL-1275 12V 7.5AH PARA UPS — [✅ 15 uds + 6x ACC1142 ($12.90) + 3x ELE0005 Forza ($20.70) = 52 baterías totales en stock GYE]",
+          "listPrice": 14.3,
+          "standardCost": 11.11,
+          "qtyAvailable": 15,
+          "requestedQty": 41,
+          "stockCoveragePct": 37
         }
       ]
     },
@@ -1028,246 +975,72 @@
       "entityRuc": "0968593840001",
       "province": "GUAYAS",
       "canton": "GUAYAQUIL",
-      "title": "ADQUISICIÓN DE IMPRESORA DE CÓDIGO DE BARRAS E INSUMOS DE ETIQUETADO PARA ACTIVOS FIJOS (GUAYAQUIL)",
+      "deliveryAddress": "Gómez Rendón entre Noguchi y Rumichaca, Guayaquil",
+      "title": "ADQUISICIÓN DE IMPRESORA DE CÓDIGO DE BARRAS TRANSFERENCIA TÉRMICA (USB/LAN/WIFI) + ROLLO ETIQUETAS VOID 2\"x1\" + 2 RIBBONS RESINA 60mmx74m",
       "status": "En Curso",
       "publishedAt": "2026-12-28T15:42:00-05:00",
       "deadlineAt": "2026-12-29T15:45:00-05:00",
-      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=pPz-y-Gi2BLCuHxbhvBqkoEafmqgoMLpC1R2Kito1EI,&op=0",
+      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=jZS-bmEHhtwb3Wx4vUnLdqe8mSh8SloG57TYsgQX9y0,&op=0",
+      "paymentTerms": "100% contra entrega total, instalación y capacitación",
+      "deliveryDays": 5,
       "priorityTier": "TIER_2",
       "categoryCode": "IMPRESION_POS",
       "categoryLabel": "IMPRESIÓN, ESCÁNERES, POS Y TÓNERS",
       "categoryBadgeColor": "#475569",
       "isHighlightedStar": false,
-      "hoursRemaining": 6.4,
+      "hoursRemaining": 4,
       "urgencyLevel": "URGENTE_HOY",
-      "estimatedTicketUsd": 261.3,
-      "winScoreTotal": 84,
+      "estimatedTicketUsd": 384.8,
+      "winScoreTotal": 67,
       "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
+      "tdrNotes": "TDR PDF leído (4 págs): Entrega e instalación en Guayaquil centro en 5 días laborables. Exige Impresora Transferencia Térmica + Térmica Directa con USB + Ethernet + WiFi, software con base de datos, 12 meses garantía equipo / 6 meses cabezal + 3 meses soporte. Adjudica al menor precio total que cumpla.",
       "warnings": [],
       "items": [
         {
           "cpc": "4491423112",
-          "description": "Impresora de código de barras e insumos de etiquetado para activos fijos",
-          "unit": "Global",
+          "description": "Impresora de código de barras transferencia térmica y térmica directa, USB + Ethernet + WiFi, software diseño con base de datos, instalación y capacitación",
+          "unit": "Unidad",
           "quantity": 1
+        },
+        {
+          "cpc": "4491423112",
+          "description": "Rollo de etiqueta adhesiva de seguridad tipo VOID para activo fijo, mate 2\" x 1\" (mín. 2.000 etiquetas/rollo)",
+          "unit": "Rollo",
+          "quantity": 1
+        },
+        {
+          "cpc": "4491423112",
+          "description": "Cinta de transferencia térmica Ribbon de resina ancho mín. 60mm x 74m para impresora de escritorio",
+          "unit": "Unidad",
+          "quantity": 2
         }
       ],
       "attachments": [
         {
-          "title": "ESPECIFICACIONES TECNICAS",
+          "title": "ESPECIFICACIONES TECNICAS (4 págs)",
           "fileType": "TDR_PDF",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=WenBwq6tMtPFGhBiCZPZSq-Q8B2tLBeFvDtxo6EZYis,&idPath=O1Aj74HIYhBsK9pMlxpbMQpoJaxlj_ltfOFXUP5RhxQ,"
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=4A6HKsm-mApfYOmeBDVbZhJHEUmBmarP0dnUGV5zWuo,&idPath=4LuWeoRUxT3PL7OtuNkW2YOEhHfPd14nO6Im-7Ffe6I,"
         },
         {
           "title": "FORMATO ORDEN DE COMPRA",
           "fileType": "PROFORMA_FORM",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=OhOQ2ucXw2MRfIe9xH-8W7WzilU69ZddQ_MyokfvJnM,&idPath=zVqMcVs2NB-TwPBmv3BvlXhqbREqscNc8_f7qsgy0Ko,"
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=Q8eRvl44IMBcs0Od_Rmw7qNiiYeg-F1yMHXGpN6Jh-E,&idPath=N0K0R4OWiCJ12Zbd9whStd6jhGWK_UktL-pApwf2vuA,"
         },
         {
           "title": "ANEXO 1",
           "fileType": "ANEXO",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=K3kWhAVH2lO2CABpf2YewRQMOfFpceR-bEv2uad5IKE,&idPath=_lY9PKJzLS0AgPYpNVsFX9S3W_U6i636l4SxTxsQQUM,"
+          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=aFidndprfL61KusOWpMxW5DdzORw0YNFHEPA75QoV9I,&idPath=vR29YSGuipbgjotCw4kkhCZZ0GpHkoRMLhaJGVTSodU,"
         }
       ],
       "suggestedProducts": [
         {
-          "sku": "IMP0012",
-          "name": "MULTIFUNCIONAL EPSON ECOTANK L3352 - WIFI - USB - 33PPM - WHITE  (C11CL62303)",
-          "listPrice": 261.3,
-          "standardCost": 201,
-          "qtyAvailable": 1,
+          "sku": "POS0085",
+          "name": "IMPRESORA TERMICA ZEBRA ZD230T TRANSFERENCIA TERMICA USB/ETHERNET — [⚠️ Bajo pedido local: verificar variante ZD230t/ZD421t con WiFi integrado (TDR exige USB+LAN+WiFi)]",
+          "listPrice": 384.8,
+          "standardCost": 295.85,
+          "qtyAvailable": 0,
           "requestedQty": 1,
-          "stockCoveragePct": 100
-        }
-      ]
-    },
-    {
-      "code": "NIC-0160017320001-2026-00031",
-      "processType": "NIC",
-      "entityName": "BANCO DE DESARROLLO DEL ECUADOR B.P. SUCURSAL ZONAL DEL AUSTRO",
-      "entityRuc": "0160017320001",
-      "province": "AZUAY",
-      "canton": "CUENCA",
-      "title": "ADQUISICIÓN DE IMPRESORA DE ETIQUETAS QR, ROLLOS DE ETIQUETAS Y CINTA DE RESINA PARA BDE CUENCA",
-      "status": "En Curso",
-      "publishedAt": "2026-12-28T10:15:00-05:00",
-      "deadlineAt": "2026-12-29T17:15:00-05:00",
-      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=5vSePyrAxfKAkM_bwLSYNs48g4m3s597HgaOLrwFRxs,&op=0",
-      "priorityTier": "TIER_2",
-      "categoryCode": "IMPRESION_POS",
-      "categoryLabel": "IMPRESIÓN, ESCÁNERES, POS Y TÓNERS",
-      "categoryBadgeColor": "#475569",
-      "isHighlightedStar": false,
-      "hoursRemaining": 7.9,
-      "urgencyLevel": "URGENTE_HOY",
-      "estimatedTicketUsd": 268.2,
-      "winScoreTotal": 81,
-      "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
-      "warnings": [],
-      "items": [
-        {
-          "cpc": "4491423112",
-          "description": "Impresora de etiquetas QR",
-          "unit": "Unidad",
-          "quantity": 1
-        },
-        {
-          "cpc": "321970013",
-          "description": "Rollos de etiquetas",
-          "unit": "Unidad",
-          "quantity": 1
-        },
-        {
-          "cpc": "389120121",
-          "description": "Cinta de resina",
-          "unit": "Unidad",
-          "quantity": 1
-        }
-      ],
-      "attachments": [
-        {
-          "title": "ESPECIFICACIONES TECNICAS",
-          "fileType": "TDR_PDF",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=6JmX4mCwy-fanY8bZUp-pkwLak6gg8yLC7ij6yKs0hQ,&idPath=IeiPeWA12MYTaXHax9dp8gOpEIMI3ylQBejMcPihyM8,"
-        },
-        {
-          "title": "MODELO ORDEN DE COMPRA",
-          "fileType": "PROFORMA_FORM",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=Qb2nTtMNtvCsBiTDKoY0D6ou9zbw_XvdYJFMh5ImWek,&idPath=1ecaxcYwNkzPAHMI7AmVEUNbm1pxMlJ9YrfQUSlaLOQ,"
-        },
-        {
-          "title": "AVISO PUBLICO",
-          "fileType": "ANEXO",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=iE4Ydg1Zzb2EvweTEwBuThybpxbFoF2A56i9DnEnm14,&idPath=IUnJ0nLgt6wah3XMtnVYrvNkCmIygrI2bwCRMwtYVW0,"
-        }
-      ],
-      "suggestedProducts": [
-        {
-          "sku": "IMP0012",
-          "name": "MULTIFUNCIONAL EPSON ECOTANK L3352 - WIFI - USB - 33PPM - WHITE  (C11CL62303)",
-          "listPrice": 261.3,
-          "standardCost": 201,
-          "qtyAvailable": 1,
-          "requestedQty": 1,
-          "stockCoveragePct": 100
-        },
-        {
-          "sku": "SUM0101",
-          "name": "ROLLO DE ETIQUETAS TÉRMICO DIRECTO PREMIUM DONNQ 3.2x1.3 CM - 2000 ETIQUETAS",
-          "listPrice": 4.2,
-          "standardCost": 3.22,
-          "qtyAvailable": 27,
-          "requestedQty": 1,
-          "stockCoveragePct": 100
-        },
-        {
-          "sku": "SUM0782",
-          "name": "CINTA RIBBON TMX1200 WAX - VALUE WAX 4.33WX3580L  (HONEYWELL 10234335)",
-          "listPrice": 2.7,
-          "standardCost": 2.05,
-          "qtyAvailable": 6,
-          "requestedQty": 1,
-          "stockCoveragePct": 100
-        }
-      ]
-    },
-    {
-      "code": "NIC-0760001070001-2026-00055",
-      "processType": "NIC",
-      "entityName": "GOBIERNO AUTONOMO DESCENTRALIZADO MUNICIPAL DEL CANTON SANTA ROSA",
-      "entityRuc": "0760001070001",
-      "province": "EL ORO",
-      "canton": "SANTA ROSA",
-      "title": "ADQUISICIÓN DE 89 EQUIPOS UPS (50x 750VA, 25x 1000VA, 8x 3000VA/1800W Y 6x 3000VA/2700W) PARA GAD SANTA ROSA",
-      "status": "En Curso",
-      "publishedAt": "2026-12-28T12:00:00-05:00",
-      "deadlineAt": "2026-12-29T13:00:00-05:00",
-      "detailUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/NCO/NCORegistroDetalle.cpe?&id=ZZas99IaWUMaovjcZVW1DLQPhr_BkbAD33ZzBDgDrKA,&op=0",
-      "priorityTier": "TIER_2",
-      "categoryCode": "ENERGIA_UPS",
-      "categoryLabel": "ENERGÍA, UPS Y RESPALDO",
-      "categoryBadgeColor": "#0F766E",
-      "isHighlightedStar": false,
-      "hoursRemaining": 3.6,
-      "urgencyLevel": "URGENTE_HOY",
-      "estimatedTicketUsd": 3521.9,
-      "winScoreTotal": 74,
-      "commercialStrategyNote": "VENTA DIRECTA (NIC ≤ $10,000): Cotizar precio competitivo ganador con stock inmediato y subir proforma firmada en FirmaEC.",
-      "warnings": [],
-      "items": [
-        {
-          "cpc": "452900031",
-          "description": "UPS 750 VA / 375W",
-          "unit": "Unidad",
-          "quantity": 50
-        },
-        {
-          "cpc": "452900031",
-          "description": "UPS 1000 VA / 500W",
-          "unit": "Unidad",
-          "quantity": 25
-        },
-        {
-          "cpc": "452900031",
-          "description": "UPS 3000 VA / 1800W",
-          "unit": "Unidad",
-          "quantity": 8
-        },
-        {
-          "cpc": "452900031",
-          "description": "UPS 3000 VA / 2700W",
-          "unit": "Unidad",
-          "quantity": 6
-        }
-      ],
-      "attachments": [
-        {
-          "title": "ESPECIFICACIONES TECNICAS",
-          "fileType": "TDR_PDF",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=Sl9qI7Glt86CQiLTeJw1NGKhw-GIdwzG6KDVmxZ-rVY,&idPath=9ShFwbqQ2cKwhDQoSYW1fd93P_1VbTVOV5MXmn0AtMY,"
-        },
-        {
-          "title": "INFORME DE NECESIDAD",
-          "fileType": "ANEXO",
-          "portalUrl": "https://www.compraspublicas.gob.ec/ProcesoContratacion/compras/GE/ExeGENBajarArchivoGeneral.cpe?Archivo=YNfJ4o1pd2m30bHnTm7FenqLpG44_nGu5Twmpl89GRk,&idPath=qsE6MMoR6QlWWS-TqKlefxcv_t9AGcWeOlEeNw8L5Xw,"
-        }
-      ],
-      "suggestedProducts": [
-        {
-          "sku": "ELE0020",
-          "name": "UPS ABLEREX AB-R1208N - 750VA - 375W - 6 TOMAS - 120V",
-          "listPrice": 23.4,
-          "standardCost": 18,
-          "qtyAvailable": 20,
-          "requestedQty": 50,
-          "stockCoveragePct": 40
-        },
-        {
-          "sku": "ELE0467",
-          "name": "BATERIA POWEST FL-1290 12V 9AH PARA UPS",
-          "listPrice": 20.9,
-          "standardCost": 15.62,
-          "qtyAvailable": 30,
-          "requestedQty": 25,
-          "stockCoveragePct": 100
-        },
-        {
-          "sku": "ELE0022",
-          "name": "UPS INTERACTIVO HIKVISION DS-UPS3000-R/X - 3000VA - 1800W - 120V / 8 TOMAS - BATERÍA 12V 9AHA",
-          "listPrice": 213,
-          "standardCost": 163.86,
-          "qtyAvailable": 2,
-          "requestedQty": 8,
-          "stockCoveragePct": 25
-        },
-        {
-          "sku": "ELE0467",
-          "name": "BATERIA POWEST FL-1290 12V 9AH PARA UPS",
-          "listPrice": 20.9,
-          "standardCost": 15.62,
-          "qtyAvailable": 30,
-          "requestedQty": 6,
-          "stockCoveragePct": 100
+          "stockCoveragePct": 0
         }
       ]
     }
